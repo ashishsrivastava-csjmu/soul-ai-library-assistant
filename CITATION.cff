@@ -8,9 +8,10 @@ authors:
     affiliation: "Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur, India"
     email: library@csjmu.ac.in
 version: 1.0.0
+doi: 10.5281/zenodo.24677869
 date-released: 2026-11-29
 license: AGPL-3.0-or-later
-repository-code: "https://github.com/REPLACE_WITH_YOUR_ACCOUNT/soul-ai-library-assistant"
+repository-code: "https://github.com/ashishsrivastava-csjmu/soul-ai-library-assistant"
 keywords:
   - library chatbot
   - OPAC
