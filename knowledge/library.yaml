@@ -1,0 +1,1511 @@
+library_name: Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur
+website: https://csjmu.ac.in/centrallibrary
+email: library@csjmu.ac.in
+webopac: http://172.22.124.11/webopac/
+elibrary: https://csjmu.refread.com/#/home
+entries:
+- id: timings
+  topic: Library timings
+  topic_hi: पुस्तकालय का समय
+  questions:
+  - What are the library timings
+  - When is the library open
+  - Library opening and closing time
+  - Till what time is the library open
+  - Is the library open on Sunday
+  - Library hours on holidays
+  - पुस्तकालय का समय क्या है
+  - लाइब्रेरी कब खुलती है
+  - लाइब्रेरी कितने बजे तक खुली रहती है
+  - library kab khulti hai
+  - library ka time kya hai
+  - library kitne baje band hoti hai
+  - kitne baje khulti hai
+  - band hone ka time
+  - sunday ko library khuli hai kya
+  keywords:
+  - timing
+  - time
+  - hours
+  - open
+  - close
+  - sunday
+  - holiday
+  - saturday
+  - samay
+  - baje
+  - band
+  - khulti
+  answer_en: 'The Central Library is open **10:00 AM to 12:00 midnight, Monday to Saturday**.
+
+    On the **second Saturday, Sundays and holidays** it is open **till 5:00 PM**.
+
+    The library is closed on national holidays, gazetted holidays and other holidays declared by the University.
+
+    Note: the **Circulation (issue/return) counter** works on a shorter schedule, 10:00 AM to 5:00 PM.
+
+    '
+  answer_hi: 'केंद्रीय पुस्तकालय **सोमवार से शनिवार, सुबह 10:00 बजे से रात 12:00 बजे** तक खुला रहता है।
+
+    **दूसरे शनिवार, रविवार और अवकाश के दिन** यह **शाम 5:00 बजे तक** खुला रहता है।
+
+    राष्ट्रीय अवकाश, राजपत्रित अवकाश और विश्वविद्यालय द्वारा घोषित अवकाश के दिन पुस्तकालय बंद रहता है।
+
+    ध्यान दें: **सर्कुलेशन (इश्यू/रिटर्न) काउंटर** सुबह 10:00 से शाम 5:00 बजे तक ही काम करता है।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/faq/
+  followups:
+  - circulation_timings
+  - rules_reading_room
+  - contact
+- id: circulation_timings
+  topic: Issue / return counter timing
+  topic_hi: इश्यू/रिटर्न काउंटर समय
+  questions:
+  - What is the circulation counter timing
+  - When can I issue or return books
+  - Book issue time
+  - Book return timing
+  - किताब कब इश्यू होती है
+  - किताब जमा करने का समय
+  - book issue karne ka time
+  keywords:
+  - circulation
+  - issue
+  - return
+  - counter
+  - desk
+  answer_en: 'The Circulation Section (issue and return of books) is at the **main entrance gate of the main building**. It is fully automated and works **10:00 AM to 5:00 PM** on working days. Bring your University/library ID card to issue or return books.
+
+    '
+  answer_hi: 'सर्कुलेशन सेक्शन (किताबों का इश्यू और रिटर्न) **मुख्य भवन के मुख्य द्वार** पर है। यह पूरी तरह स्वचालित है और कार्यदिवसों पर **सुबह 10:00 से शाम 5:00 बजे** तक काम करता है। किताब इश्यू या जमा करने के लिए अपना विश्वविद्यालय/पुस्तकालय पहचान पत्र साथ लाएँ।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-sections/
+  followups:
+  - borrow_limits
+  - fines
+  - renewal
+- id: about
+  topic: About the library
+  topic_hi: पुस्तकालय के बारे में
+  questions:
+  - Tell me about the Central Library
+  - About the library
+  - What is the central library
+  - Library overview
+  - केंद्रीय पुस्तकालय के बारे में बताइए
+  - library ke bare me batao
+  - library
+  - central library
+  - पुस्तकालय
+  keywords:
+  - about
+  - overview
+  - building
+  - introduction
+  - library
+  - central library
+  - पुस्तकालय
+  answer_en: 'The Central Library of CSJMU is housed in a centrally located, three-storied building with modern facilities and seating for about **700 users**. It holds more than **1,63,000 printed books**, plus e-books, theses, rare books, periodicals and bound journal volumes, and gives access to e-journals, e-books, databases and video lectures. It serves the students, faculty and staff of the University and research scholars of affiliated colleges.
+
+    '
+  answer_hi: 'सीएसजेएमयू का केंद्रीय पुस्तकालय एक केंद्र में स्थित तीन मंज़िला भवन में है, जिसमें आधुनिक सुविधाएँ और लगभग **700 पाठकों** के बैठने की व्यवस्था है। इसमें **1,63,000 से अधिक मुद्रित पुस्तकें**, ई-बुक्स, शोध-प्रबंध, दुर्लभ पुस्तकें, पत्रिकाएँ और जर्नल के बाउंड वॉल्यूम हैं, साथ ही ई-जर्नल, ई-बुक, डेटाबेस और वीडियो व्याख्यानों की सुविधा है। यह विश्वविद्यालय के छात्रों, शिक्षकों, कर्मचारियों और संबद्ध महाविद्यालयों के शोधार्थियों को सेवा देता है।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/
+  followups:
+  - collection
+  - sections
+  - timings
+- id: collection
+  topic: Collection at a glance
+  topic_hi: संग्रह एक नज़र में
+  questions:
+  - How many books are in the library
+  - Library collection statistics
+  - Collection at a glance
+  - How many e-books and e-journals
+  - How many theses
+  - पुस्तकालय में कितनी किताबें हैं
+  - library me kitni books hai
+  keywords:
+  - collection
+  - books
+  - count
+  - statistics
+  - e-books
+  - e-journals
+  - theses
+  - databases
+  answer_en: '**Collection at a glance**
+
+    - Books: 1,63,314+ (about 15,000 in the Reference Section)
+
+    - E-books: 36,438+
+
+    - E-journals: 57,604+ (through ONOS)
+
+    - Databases: 20+
+
+    - Theses: 10,345+ (on Shodhganga)
+
+    - Average walk-ins: 700 per day; issues/returns: about 600 per day
+
+    - Student-to-book ratio 1:21
+
+    The library is fully computerised, Wi-Fi enabled, has air-conditioned reading halls, computer labs, reprographic facilities and a lab for persons with disabilities.
+
+    '
+  answer_hi: '**संग्रह एक नज़र में**
+
+    - पुस्तकें: 1,63,314+ (लगभग 15,000 संदर्भ अनुभाग में)
+
+    - ई-बुक्स: 36,438+
+
+    - ई-जर्नल: 57,604+ (ONOS के माध्यम से)
+
+    - डेटाबेस: 20+
+
+    - शोध-प्रबंध: 10,345+ (शोधगंगा पर)
+
+    - प्रतिदिन औसतन 700 पाठक आते हैं; लगभग 600 इश्यू/रिटर्न प्रतिदिन
+
+    - छात्र-पुस्तक अनुपात 1:21
+
+    पुस्तकालय पूरी तरह कम्प्यूटरीकृत, वाई-फाई युक्त है; वातानुकूलित वाचनालय, कंप्यूटर लैब, फोटोकॉपी सुविधा और दिव्यांगजन लैब उपलब्ध हैं।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-at-a-glance/
+  followups:
+  - eresources
+  - theses
+  - opac_help
+- id: membership
+  topic: Membership
+  topic_hi: सदस्यता
+  questions:
+  - How to become a library member
+  - How do I get library membership
+  - Membership process
+  - Who can join the library
+  - Can outsiders use the library
+  - Library card kaise banega
+  - पुस्तकालय की सदस्यता कैसे लें
+  - सदस्य कैसे बनें
+  keywords:
+  - membership
+  - member
+  - join
+  - register
+  - registration
+  - card
+  - eligibility
+  - outsider
+  - external
+  answer_en: 'All students, faculty, officers, research scholars and employees of the University can become members.
+
+    - **Students:** collect the membership form from your department, get it approved and recommended by the HOD/Director, and the department forwards it to the Central Library.
+
+    - **Non-teaching employees:** submit the form attested by the concerned Assistant Registrar.
+
+    - **Teachers and research scholars of other institutions** may use the library for consultation with proper identity/recommendation from their authority.
+
+    The Membership Section is at the main entrance gate of the main building. You can also register online from the campus network at http://172.22.124.11/webopac/MemberRequest.aspx.
+
+    '
+  answer_hi: 'विश्वविद्यालय के सभी छात्र, शिक्षक, अधिकारी, शोधार्थी और कर्मचारी सदस्य बन सकते हैं।
+
+    - **छात्र:** अपने विभाग से सदस्यता फॉर्म लें, विभागाध्यक्ष/निदेशक से अनुमोदन व संस्तुति कराएँ; विभाग इसे केंद्रीय पुस्तकालय को भेजता है।
+
+    - **गैर-शैक्षणिक कर्मचारी:** संबंधित सहायक कुलसचिव से सत्यापित फॉर्म जमा करें।
+
+    - **अन्य संस्थानों के शिक्षक व शोधार्थी** उचित पहचान/संस्तुति के साथ परामर्श हेतु पुस्तकालय का उपयोग कर सकते हैं।
+
+    सदस्यता अनुभाग मुख्य भवन के मुख्य द्वार पर है। परिसर नेटवर्क से ऑनलाइन पंजीकरण भी कर सकते हैं: http://172.22.124.11/webopac/MemberRequest.aspx
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/online-library-membership/
+  followups:
+  - forms
+  - id_card
+  - borrow_limits
+- id: forms
+  topic: Forms & downloads
+  topic_hi: फॉर्म व डाउनलोड
+  questions:
+  - Where can I download the membership form
+  - Library forms
+  - Book recommendation form
+  - Photocopy indent form
+  - Plagiarism report form
+  - फॉर्म कहाँ से डाउनलोड करें
+  - membership form download
+  keywords:
+  - form
+  - download
+  - recommendation
+  - indent
+  - xerox
+  - photocopy
+  - plagiarism form
+  answer_en: 'Forms available on the Downloads page:
+
+    - Library membership form for students: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Students_Identity-Card_Form.docx
+
+    - Membership form for faculty/staff/others: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Faculty_Identity-Card_Form.docx
+
+    - Book recommendation form: https://drive.google.com/file/d/1-uni5Ur0p9ai9vqtXJphFvZFEDqW0axU/view
+
+    - Plagiarism notice: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Notice-for-Plag.pdf
+
+    - Plagiarism report form: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2026/06/plagiarism-2026.doc
+
+    - Photocopy/Xerox indent form: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/06/Xerox_Indent_Form.pdf
+
+    '
+  answer_hi: 'डाउनलोड पेज पर उपलब्ध फॉर्म:
+
+    - छात्रों के लिए सदस्यता फॉर्म: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Students_Identity-Card_Form.docx
+
+    - शिक्षक/कर्मचारी/अन्य के लिए सदस्यता फॉर्म: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Faculty_Identity-Card_Form.docx
+
+    - पुस्तक अनुशंसा फॉर्म: https://drive.google.com/file/d/1-uni5Ur0p9ai9vqtXJphFvZFEDqW0axU/view
+
+    - साहित्यिक चोरी (प्लेजरिज़्म) सूचना: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Notice-for-Plag.pdf
+
+    - प्लेजरिज़्म रिपोर्ट फॉर्म: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2026/06/plagiarism-2026.doc
+
+    - फोटोकॉपी इंडेंट फॉर्म: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/06/Xerox_Indent_Form.pdf
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/downloads/
+  followups:
+  - membership
+  - plagiarism
+  - photocopy
+- id: borrow_limits
+  topic: How many books can I borrow
+  topic_hi: कितनी किताबें ले सकते हैं
+  questions:
+  - How many books can I issue
+  - How many books can students borrow
+  - Book issue limit
+  - Loan period
+  - For how many days can I keep a book
+  - How many books can faculty borrow
+  - कितनी किताबें इश्यू हो सकती हैं
+  - कितने दिन के लिए किताब मिलती है
+  - kitni books issue ho sakti hai
+  - kitne din ke liye book milti hai
+  keywords:
+  - limit
+  - borrow
+  - issue
+  - loan
+  - period
+  - days
+  - copies
+  - maximum
+  answer_en: '| Member | Max books | Loan period |
+
+    |---|---|---|
+
+    | Students | 4 | 30 days |
+
+    | Faculty | 6 | 90 days |
+
+    | Officers | 4 | 30 days |
+
+    | Staff | 2 | 30 days |
+
+    Reference books, newspapers, magazines and journals cannot be taken out of the library.
+
+    '
+  answer_hi: '| सदस्य | अधिकतम पुस्तकें | अवधि |
+
+    |---|---|---|
+
+    | छात्र | 4 | 30 दिन |
+
+    | शिक्षक | 6 | 90 दिन |
+
+    | अधिकारी | 4 | 30 दिन |
+
+    | कर्मचारी | 2 | 30 दिन |
+
+    संदर्भ पुस्तकें, समाचार पत्र, पत्रिकाएँ और जर्नल पुस्तकालय से बाहर नहीं ले जाए जा सकते।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-rules/
+  followups:
+  - fines
+  - renewal
+  - reference_rule
+- id: fines
+  topic: Overdue fines
+  topic_hi: विलंब शुल्क
+  questions:
+  - What is the fine for late return
+  - Overdue charges
+  - Late fee per day
+  - Penalty for returning book late
+  - देर से किताब लौटाने पर जुर्माना कितना है
+  - fine kitna lagta hai
+  - late fees
+  keywords:
+  - fine
+  - penalty
+  - overdue
+  - late
+  - charge
+  - jurmana
+  - late fee
+  answer_en: 'Overdue charges per book per day:
+
+    - **Students:** Rs 1/day for the first 30 overdue days, Rs 2/day for the next 30 days, Rs 5/day after 60 days.
+
+    - **Faculty, Officers and Staff:** Rs 1/day.
+
+    Absence from the University is not accepted as a reason for late return. Please return or re-issue books before the due date.
+
+    '
+  answer_hi: 'प्रति पुस्तक प्रति दिन विलंब शुल्क:
+
+    - **छात्र:** पहले 30 दिन ₹1/दिन, अगले 30 दिन ₹2/दिन, 60 दिन के बाद ₹5/दिन।
+
+    - **शिक्षक, अधिकारी और कर्मचारी:** ₹1/दिन।
+
+    विश्वविद्यालय से अनुपस्थिति देर से लौटाने का कारण नहीं मानी जाती। कृपया नियत तिथि से पहले पुस्तक लौटाएँ या पुनः इश्यू कराएँ।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-rules/
+  followups:
+  - borrow_limits
+  - lost_damaged
+  - my_account
+- id: renewal
+  topic: Re-issue / renewal
+  topic_hi: पुनः इश्यू
+  questions:
+  - How to renew a book
+  - Can I re-issue a book
+  - Extend due date
+  - किताब दोबारा इश्यू कैसे कराएँ
+  - book renew kaise kare
+  keywords:
+  - renew
+  - renewal
+  - reissue
+  - re-issue
+  - extend
+  answer_en: 'Bring the book and your ID card to the Circulation counter (10:00 AM to 5:00 PM) to get it re-issued before the due date. The librarian may refuse re-issue or recall a book at any time, for example if another reader needs it. The library website does not list online renewal, so please re-issue at the counter.
+
+    '
+  answer_hi: 'नियत तिथि से पहले पुस्तक और पहचान पत्र लेकर सर्कुलेशन काउंटर (सुबह 10 से शाम 5 बजे) पर जाएँ और पुनः इश्यू कराएँ। पुस्तकालयाध्यक्ष किसी भी समय पुनः इश्यू से मना कर सकते हैं या पुस्तक वापस मँगा सकते हैं, जैसे किसी अन्य पाठक को उसकी आवश्यकता हो। वेबसाइट पर ऑनलाइन नवीनीकरण की सुविधा नहीं दी गई है, इसलिए कृपया काउंटर पर ही पुनः इश्यू कराएँ।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-rules/
+  followups:
+  - circulation_timings
+  - fines
+- id: lost_damaged
+  topic: Lost or damaged book
+  topic_hi: खोई/क्षतिग्रस्त पुस्तक
+  questions:
+  - What if I lose a library book
+  - Lost book policy
+  - Damaged book charges
+  - किताब खो जाए तो क्या करें
+  - book kho gayi
+  keywords:
+  - lost
+  - damaged
+  - missing
+  - replace
+  - mutilated
+  - torn
+  answer_en: 'You are responsible for every item issued on your card. If a book is lost or damaged you must **replace it with the same book, or pay its price plus 20% plus the cost of the barcode/RFID tag**. Marking, underlining, clipping or otherwise damaging books is prohibited, and a mutilated book must be replaced by the borrower. Check a book for missing pages or damage before you borrow it.
+
+    '
+  answer_hi: 'आपके कार्ड पर इश्यू हर सामग्री की ज़िम्मेदारी आपकी है। पुस्तक खो जाने या क्षतिग्रस्त होने पर आपको **वही पुस्तक बदलकर देनी होगी, या उसका मूल्य + 20% + बारकोड/RFID टैग की लागत** चुकानी होगी। पुस्तकों पर निशान लगाना, रेखांकित करना या पन्ने काटना मना है; क्षतिग्रस्त पुस्तक उधारकर्ता को बदलनी होगी। इश्यू कराने से पहले पुस्तक के पन्ने व स्थिति जाँच लें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-rules/
+  followups:
+  - fines
+  - id_card
+- id: id_card
+  topic: ID card rules
+  topic_hi: पहचान पत्र नियम
+  questions:
+  - Is ID card required in the library
+  - I lost my library card
+  - Can my friend use my card
+  - Library card lost what to do
+  - आई कार्ड खो गया
+  - id card zaroori hai kya
+  keywords:
+  - id card
+  - identity
+  - card
+  - lost card
+  - transferable
+  - duplicate
+  answer_en: 'Yes. Carry your library membership/University ID card inside the library and show it when asked. It is required to issue and return books and is **non-transferable**. If you lose it, report at once to the University Security and the Library Circulation counter; you remain responsible for any misuse of the original or duplicate card.
+
+    '
+  answer_hi: 'हाँ। पुस्तकालय में अपना सदस्यता/विश्वविद्यालय पहचान पत्र साथ रखें और माँगने पर दिखाएँ। पुस्तक इश्यू/रिटर्न के लिए यह आवश्यक है और यह **हस्तांतरणीय नहीं** है। खो जाने पर तुरंत विश्वविद्यालय सुरक्षा और पुस्तकालय सर्कुलेशन काउंटर को सूचित करें; मूल या डुप्लीकेट कार्ड के दुरुपयोग की ज़िम्मेदारी आपकी रहेगी।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/faq/
+  followups:
+  - membership
+  - rules_reading_room
+- id: rules_reading_room
+  topic: Library rules
+  topic_hi: पुस्तकालय नियम
+  questions:
+  - What are the library rules
+  - Can I bring my bag inside
+  - Are personal books allowed in the library
+  - Can I eat in the library
+  - Reading room rules
+  - पुस्तकालय के नियम क्या हैं
+  - क्या बैग अंदर ले जा सकते हैं
+  - apni books le ja sakte hai kya
+  keywords:
+  - rules
+  - regulations
+  - bag
+  - personal books
+  - silence
+  - food
+  - belongings
+  - discipline
+  answer_en: 'Main rules:
+
+    - Use the library only for academic study, research and consultation; keep strict silence.
+
+    - **Bags and handbags are not allowed** inside; keep belongings at the entrance. Do not leave valuables (laptop, phone, cash, cards) in bags; the library is not responsible for loss.
+
+    - **Personal books and printed material are not allowed** inside. Issued library books may be brought only for return or re-issue.
+
+    - No smoking, eating, drinking or spitting.
+
+    - Do not reserve seats by leaving belongings on tables. Unattended items left over 24 hours may be removed.
+
+    - Return books and journals to their place after use. Reference books, newspapers and journals cannot be taken out.
+
+    - Carry your ID card and show it on request.
+
+    Rules may be revised by the library at any time.
+
+    '
+  answer_hi: 'मुख्य नियम:
+
+    - पुस्तकालय का उपयोग केवल अध्ययन, शोध और परामर्श के लिए करें; पूर्ण शांति बनाए रखें।
+
+    - **बैग/हैंडबैग अंदर ले जाना मना है**; सामान प्रवेश द्वार पर रखें। कीमती वस्तुएँ (लैपटॉप, फोन, नकदी, कार्ड) बैग में न छोड़ें; नुकसान की ज़िम्मेदारी पुस्तकालय की नहीं है।
+
+    - **निजी पुस्तकें व मुद्रित सामग्री अंदर ले जाना मना है**। इश्यू पुस्तकें केवल लौटाने या पुनः इश्यू के लिए लाएँ।
+
+    - धूम्रपान, खाना, पीना और थूकना वर्जित है।
+
+    - मेज़ पर सामान रखकर सीट आरक्षित न करें। 24 घंटे से अधिक छोड़ा सामान हटाया जा सकता है।
+
+    - उपयोग के बाद पुस्तकें/जर्नल यथास्थान रखें। संदर्भ पुस्तकें, समाचार पत्र व जर्नल बाहर नहीं ले जा सकते।
+
+    - पहचान पत्र साथ रखें और माँगने पर दिखाएँ।
+
+    पुस्तकालय नियमों में कभी भी संशोधन कर सकता है।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-rules/
+  followups:
+  - computer_lab_rules
+  - id_card
+  - timings
+- id: computer_lab_rules
+  topic: Computer lab rules
+  topic_hi: कंप्यूटर लैब नियम
+  questions:
+  - Computer lab rules
+  - Can I watch movies on library computers
+  - Rules for using library computers
+  - कंप्यूटर लैब के नियम
+  keywords:
+  - computer
+  - lab
+  - games
+  - movies
+  - settings
+  - cables
+  answer_en: 'Library computers are for academic use only. Playing games and watching movies is prohibited anywhere in the library. Do not change computer settings or displays, and do not unplug cables, network connections or peripherals. You are responsible for your own pen drives, discs, phones and wallets.
+
+    '
+  answer_hi: 'पुस्तकालय के कंप्यूटर केवल शैक्षणिक उपयोग के लिए हैं। पुस्तकालय परिसर में गेम खेलना और फ़िल्म देखना वर्जित है। कंप्यूटर की सेटिंग या डिस्प्ले न बदलें और केबल, नेटवर्क कनेक्शन या अन्य उपकरण न निकालें। अपने पेन ड्राइव, डिस्क, फोन और पर्स की ज़िम्मेदारी आपकी है।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/faq/
+  followups:
+  - digital_library
+  - wifi
+- id: reference_rule
+  topic: Reference section
+  topic_hi: संदर्भ अनुभाग
+  questions:
+  - Can I issue reference books
+  - What is in the reference section
+  - Can I take newspapers home
+  - संदर्भ पुस्तकें इश्यू होती हैं क्या
+  keywords:
+  - reference
+  - encyclopaedia
+  - dictionary
+  - annual report
+  - non-issuable
+  answer_en: 'No. The Reference Section holds non-issuable resources such as annual reports, dictionaries and encyclopaedias (about 15,000 books). They can be consulted only inside the section. Newspapers, magazines and journals also cannot be taken out of the library.
+
+    '
+  answer_hi: 'नहीं। संदर्भ अनुभाग में वार्षिक रिपोर्ट, शब्दकोश और विश्वकोश जैसी लगभग 15,000 गैर-इश्यू पुस्तकें हैं, जिन्हें केवल अनुभाग के भीतर ही पढ़ा जा सकता है। समाचार पत्र, पत्रिकाएँ और जर्नल भी बाहर नहीं ले जा सकते।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-sections/
+  followups:
+  - sections
+  - borrow_limits
+- id: sections
+  topic: Library sections
+  topic_hi: पुस्तकालय अनुभाग
+  questions:
+  - What are the sections of the library
+  - Where is the acquisition section
+  - Where is the periodicals section
+  - Library sections and floors
+  - पुस्तकालय के अनुभाग कौन से हैं
+  - library ke sections
+  keywords:
+  - section
+  - sections
+  - acquisition
+  - technical
+  - periodicals
+  - display
+  - theses section
+  - floor
+  answer_en: '- **Membership** – main entrance gate, main building.
+
+    - **Circulation** (issue/return, fully automated) – main entrance gate; 10:00 AM to 5:00 PM.
+
+    - **Acquisition** – ground floor; buys books recommended by faculty through HODs (recommendation form on the Downloads page).
+
+    - **Technical** – ground floor; processes books before they go to the stacks.
+
+    - **Reference** – non-issuable dictionaries, encyclopaedias, annual reports.
+
+    - **Display / Exhibitions** – first floor; shows newly added books.
+
+    - **Theses** – hard copies of awarded theses (soft copies on Shodhganga).
+
+    - **Periodicals** – magazines and newspapers; e-newspapers and e-magazines through PressReader.
+
+    - **Computer** – ground floor; main server, scanners, printers.
+
+    '
+  answer_hi: '- **सदस्यता** – मुख्य भवन का मुख्य द्वार।
+
+    - **सर्कुलेशन** (इश्यू/रिटर्न, पूर्णतः स्वचालित) – मुख्य द्वार; सुबह 10 से शाम 5 बजे।
+
+    - **अधिग्रहण (Acquisition)** – भूतल; विभागाध्यक्षों के माध्यम से शिक्षकों द्वारा अनुशंसित पुस्तकें खरीदता है (अनुशंसा फॉर्म डाउनलोड पेज पर)।
+
+    - **तकनीकी** – भूतल; पुस्तकों को स्टैक में रखने से पहले संसाधित करता है।
+
+    - **संदर्भ** – गैर-इश्यू शब्दकोश, विश्वकोश, वार्षिक रिपोर्ट।
+
+    - **प्रदर्शन/प्रदर्शनी** – प्रथम तल; नई पुस्तकों का प्रदर्शन।
+
+    - **शोध-प्रबंध** – पुरस्कृत शोध-प्रबंधों की हार्ड कॉपी (सॉफ्ट कॉपी शोधगंगा पर)।
+
+    - **पत्रिकाएँ** – पत्रिकाएँ और समाचार पत्र; ई-समाचार पत्र व ई-पत्रिकाएँ PressReader पर।
+
+    - **कंप्यूटर** – भूतल; मुख्य सर्वर, स्कैनर, प्रिंटर।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-sections/
+  followups:
+  - circulation_timings
+  - reference_rule
+  - theses
+- id: services
+  topic: Library services
+  topic_hi: पुस्तकालय सेवाएँ
+  questions:
+  - What services does the library provide
+  - List of library services
+  - Library facilities
+  - पुस्तकालय कौन-कौन सी सेवाएँ देता है
+  - library ki suvidhayen
+  keywords:
+  - services
+  - facilities
+  - rfid
+  - barcode
+  - qr
+  - gate
+  - cctv
+  - cubicles
+  answer_en: 'Main services:
+
+    - **E-library** – e-books, e-journals, databases and e-theses, 24x7 with remote access.
+
+    - **Web OPAC** – catalogue search with holdings, membership status and dues: http://172.22.124.11/webopac/
+
+    - **Circulation** – computerised issue/return at the main gate (10:00 AM to 5:00 PM); barcoded collection and ID cards.
+
+    - **QR code access** to e-resources displayed across the library.
+
+    - **e-News Clipping Service** – news about the CSJMU community compiled from newspapers.
+
+    - **Digital Library & Internet** – 20 cubicles for 40 users with full-text journals, books and theses.
+
+    - **Wi-Fi** for members'' own devices.
+
+    - **Audio-Visual lab for Persons with Disabilities (PWD)**.
+
+    - **Automatic gate entry**, CCTV coverage, reprographic (photocopy) facility, air-conditioned reading halls with 700+ seats.
+
+    '
+  answer_hi: 'मुख्य सेवाएँ:
+
+    - **ई-लाइब्रेरी** – ई-बुक, ई-जर्नल, डेटाबेस व ई-थीसिस, 24x7, रिमोट एक्सेस सहित।
+
+    - **वेब OPAC** – होल्डिंग, सदस्यता स्थिति व बकाया सहित कैटलॉग खोज: http://172.22.124.11/webopac/
+
+    - **सर्कुलेशन** – मुख्य द्वार पर कम्प्यूटरीकृत इश्यू/रिटर्न (सुबह 10–शाम 5); बारकोड युक्त संग्रह व पहचान पत्र।
+
+    - पूरे पुस्तकालय में ई-संसाधनों के **QR कोड**।
+
+    - **ई-न्यूज़ क्लिपिंग सेवा** – समाचार पत्रों से सीएसजेएमयू से जुड़ी खबरों का संकलन।
+
+    - **डिजिटल लाइब्रेरी व इंटरनेट** – 40 उपयोगकर्ताओं के लिए 20 क्यूबिकल।
+
+    - सदस्यों के अपने उपकरणों के लिए **वाई-फाई**।
+
+    - **दिव्यांगजन (PWD) हेतु ऑडियो-विज़ुअल लैब**।
+
+    - **स्वचालित गेट एंट्री**, CCTV, फोटोकॉपी सुविधा, 700+ सीटों वाले वातानुकूलित वाचनालय।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - eresources
+  - pwd_lab
+  - nitya_soochna
+- id: eresources
+  topic: E-resources
+  topic_hi: ई-संसाधन
+  questions:
+  - What e-resources are available
+  - Which databases does the library subscribe to
+  - List of e-journals and databases
+  - Do we have J-Gate
+  - Is HeinOnline available
+  - ई-संसाधन कौन से हैं
+  - e-journals kaise access kare
+  keywords:
+  - e-resources
+  - database
+  - databases
+  - journals
+  - jgate
+  - heinonline
+  - scc
+  - epw
+  - taylor
+  - francis
+  - ebooks
+  - subscription
+  answer_en: 'Subscribed e-resources (accessible on the University IP and remotely through the CSJMU e-Library):
+
+    - **ONOS (One Nation One Subscription)** – https://onos.gov.in/
+
+    - **J-Gate** – https://jgateplus-csjmu.refread.com/search
+
+    - **HeinOnline** – https://heinonline-csjmu.refread.com/HOL/Welcome
+
+    - **SCC Online** – https://scc-csjmu.refread.com/
+
+    - **Economic & Political Weekly** – https://epw-csjmu.refread.com/
+
+    - **Taylor & Francis** e-books (Commerce & Management, Science, Humanities & Social Sciences)
+
+    - **Bibliotex**, **World Technologies e-books**, **The InfoLibrary**, **Bhasha Prakashan**, **AIR Online**, **Astral e-books**, **Digikosh**
+
+    - **Shodhganga** (e-theses) – http://ietd.inflibnet.ac.in/
+
+    Free national resources: National Digital Library (https://ndl.iitkgp.ac.in), UP Higher Education Digital Library (https://heecontent.upsdc.gov.in/), INFLIBNET, South Asia Archive, World e-Book Library.
+
+    For access problems write to library@csjmu.ac.in.
+
+    '
+  answer_hi: 'सदस्यता प्राप्त ई-संसाधन (विश्वविद्यालय IP पर और CSJMU ई-लाइब्रेरी से रिमोट एक्सेस):
+
+    - **ONOS (वन नेशन वन सब्सक्रिप्शन)** – https://onos.gov.in/
+
+    - **J-Gate** – https://jgateplus-csjmu.refread.com/search
+
+    - **HeinOnline** – https://heinonline-csjmu.refread.com/HOL/Welcome
+
+    - **SCC Online** – https://scc-csjmu.refread.com/
+
+    - **Economic & Political Weekly** – https://epw-csjmu.refread.com/
+
+    - **Taylor & Francis** ई-बुक्स (वाणिज्य व प्रबंधन, विज्ञान, मानविकी व सामाजिक विज्ञान)
+
+    - **Bibliotex**, **World Technologies e-books**, **The InfoLibrary**, **भाषा प्रकाशन**, **AIR Online**, **Astral e-books**, **Digikosh**
+
+    - **शोधगंगा** (ई-थीसिस) – http://ietd.inflibnet.ac.in/
+
+    निःशुल्क राष्ट्रीय संसाधन: नेशनल डिजिटल लाइब्रेरी (https://ndl.iitkgp.ac.in), यूपी उच्च शिक्षा डिजिटल लाइब्रेरी (https://heecontent.upsdc.gov.in/), INFLIBNET, South Asia Archive, World e-Book Library।
+
+    एक्सेस में समस्या हो तो library@csjmu.ac.in पर लिखें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/e-resources/
+  followups:
+  - remote_access
+  - onos
+  - open_access
+- id: remote_access
+  topic: Remote access / e-Library app
+  topic_hi: रिमोट एक्सेस / ऐप
+  questions:
+  - How to access e-resources from home
+  - Remote access to e-journals
+  - CSJMU e-library login
+  - Is there a library app
+  - Off campus access
+  - घर से ई-जर्नल कैसे पढ़ें
+  - ghar se e-resources kaise access kare
+  - library app
+  keywords:
+  - remote
+  - off-campus
+  - home
+  - app
+  - refread
+  - e-library
+  - login
+  - mobile
+  answer_en: 'Use the **CSJMU e-Library (Refread platform)**: https://csjmu.refread.com/#/home. Log in with your e-Library credentials to read subscribed e-books, e-journals and databases from anywhere, 24x7. It is available to students, faculty, staff and research scholars.
+
+    The **CSJMU eLibrary App** is on Google Play (Android) and the Apple App Store (iOS). A remote-access user guide is on the Research Support page. For registration or login help, contact the Central Library or email library@csjmu.ac.in.
+
+    '
+  answer_hi: '**CSJMU ई-लाइब्रेरी (Refread प्लेटफ़ॉर्म)** का उपयोग करें: https://csjmu.refread.com/#/home। अपने ई-लाइब्रेरी लॉगिन से कहीं से भी, 24x7, सदस्यता प्राप्त ई-बुक, ई-जर्नल और डेटाबेस पढ़ सकते हैं। यह छात्रों, शिक्षकों, कर्मचारियों और शोधार्थियों के लिए उपलब्ध है।
+
+    **CSJMU eLibrary App** गूगल प्ले (एंड्रॉइड) और ऐपल ऐप स्टोर (iOS) पर उपलब्ध है। रिमोट एक्सेस गाइड रिसर्च सपोर्ट पेज पर है। पंजीकरण या लॉगिन में सहायता के लिए केंद्रीय पुस्तकालय से संपर्क करें या library@csjmu.ac.in पर लिखें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/%f0%9f%93%9a-csjmu-e-library/
+  followups:
+  - eresources
+  - wifi
+  - contact
+- id: onos
+  topic: ONOS
+  topic_hi: ONOS
+  questions:
+  - What is ONOS
+  - One Nation One Subscription
+  - How to use ONOS
+  - ONOS क्या है
+  keywords:
+  - onos
+  - one nation one subscription
+  answer_en: '**ONOS (One Nation One Subscription)** is the Government of India''s national subscription that gives the University access to international research journals and articles, more than 57,000 e-journals. Access it at https://onos.gov.in/ from the University network or through the CSJMU e-Library remote access.
+
+    '
+  answer_hi: '**ONOS (वन नेशन वन सब्सक्रिप्शन)** भारत सरकार की राष्ट्रीय सदस्यता है, जिससे विश्वविद्यालय को 57,000 से अधिक अंतरराष्ट्रीय शोध जर्नल व लेखों तक पहुँच मिलती है। विश्वविद्यालय नेटवर्क से या CSJMU ई-लाइब्रेरी रिमोट एक्सेस से https://onos.gov.in/ पर जाएँ।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/onos/
+  followups:
+  - eresources
+  - remote_access
+- id: delnet
+  topic: DELNET / Inter-library loan
+  topic_hi: DELNET / अंतर-पुस्तकालय ऋण
+  questions:
+  - What is DELNET
+  - Inter library loan
+  - Can I get a book from another library
+  - ILL service
+  - DELNET क्या है
+  - dusri library se book
+  keywords:
+  - delnet
+  - ill
+  - inter-library
+  - interlibrary
+  - resource sharing
+  answer_en: '**DELNET (Developing Library Network, New Delhi)** is a resource-sharing network of more than 9,000 institutions across India. Through it the library can obtain documents that are not in its own collection from other institutions. Search at https://discovery.delnet.in/. To request an item through DELNET or the Document Delivery Service, email library@csjmu.ac.in with the full details.
+
+    '
+  answer_hi: '**DELNET (डेवलपिंग लाइब्रेरी नेटवर्क, नई दिल्ली)** भारत के 9,000 से अधिक संस्थानों का संसाधन-साझाकरण नेटवर्क है। इसके माध्यम से पुस्तकालय अपने संग्रह में न होने वाले दस्तावेज़ अन्य संस्थानों से मँगवा सकता है। खोज: https://discovery.delnet.in/। DELNET या डॉक्यूमेंट डिलीवरी सेवा से कोई सामग्री मँगाने के लिए पूरा विवरण library@csjmu.ac.in पर ईमेल करें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/delnet/
+  followups:
+  - edds
+  - research_support
+- id: edds
+  topic: Document delivery (EDDS)
+  topic_hi: डॉक्यूमेंट डिलीवरी (EDDS)
+  questions:
+  - How to request a research article
+  - Document delivery service
+  - EDDS
+  - Can the library send me an article
+  - आर्टिकल कैसे मँगाएँ
+  keywords:
+  - edds
+  - document delivery
+  - article
+  - chapter
+  - request
+  answer_en: 'The **Electronic Document Delivery Service (EDDS)** provides electronic copies of research articles, book chapters and standards held by the library to authorised University users. If the document is not in the library, it is obtained from other institutions through DELNET or other organisations. To request, email the full details to **library@csjmu.ac.in**.
+
+    '
+  answer_hi: '**इलेक्ट्रॉनिक डॉक्यूमेंट डिलीवरी सेवा (EDDS)** विश्वविद्यालय के अधिकृत उपयोगकर्ताओं को पुस्तकालय में उपलब्ध शोध लेखों, पुस्तक अध्यायों और मानकों की इलेक्ट्रॉनिक प्रतियाँ देती है। यदि दस्तावेज़ पुस्तकालय में नहीं है, तो उसे DELNET या अन्य संस्थानों से मँगवाया जाता है। अनुरोध के लिए पूरा विवरण **library@csjmu.ac.in** पर ईमेल करें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/research-sypport/
+  followups:
+  - delnet
+  - research_support
+- id: research_support
+  topic: Research support
+  topic_hi: शोध सहायता
+  questions:
+  - What research support does the library give
+  - Help for research scholars
+  - Journal finder
+  - ORCID help
+  - शोध सहायता
+  - research scholars ke liye suvidha
+  keywords:
+  - research
+  - scholar
+  - orcid
+  - journal finder
+  - doaj
+  - vidwan
+  - publishing
+  answer_en: 'Research support services:
+
+    - **Plagiarism check** with the subscribed **DrillBit** software (user guides at drillbitplagiarism.com/userGuides).
+
+    - **Document delivery (EDDS)** and **DELNET** for articles not held by the library.
+
+    - **Electronic thesis submission** to Shodhganga as per INFLIBNET guidelines.
+
+    - **Research writing & publishing tools**: DOAJ and the journal finders of Elsevier, Wiley, Springer, Taylor & Francis, IEEE and Sage.
+
+    - **Author identifiers**: ORCID, Vidwan, Scopus Author ID, Google Scholar, ResearchGate.
+
+    - **IRINS** (https://csjmu.irins.org/) to showcase the University''s research output, and **Abhilekh Patal** for National Archives records.
+
+    Contact: library@csjmu.ac.in
+
+    '
+  answer_hi: 'शोध सहायता सेवाएँ:
+
+    - सदस्यता प्राप्त **DrillBit** सॉफ़्टवेयर से **प्लेजरिज़्म जाँच** (गाइड: drillbitplagiarism.com/userGuides)।
+
+    - पुस्तकालय में अनुपलब्ध लेखों के लिए **डॉक्यूमेंट डिलीवरी (EDDS)** और **DELNET**।
+
+    - INFLIBNET दिशानिर्देशों के अनुसार **शोधगंगा पर ई-थीसिस जमा** करना।
+
+    - **शोध लेखन व प्रकाशन उपकरण**: DOAJ तथा Elsevier, Wiley, Springer, Taylor & Francis, IEEE और Sage के जर्नल फाइंडर।
+
+    - **लेखक पहचान**: ORCID, Vidwan, Scopus Author ID, Google Scholar, ResearchGate।
+
+    - विश्वविद्यालय के शोध को प्रदर्शित करने हेतु **IRINS** (https://csjmu.irins.org/) और राष्ट्रीय अभिलेखागार हेतु **अभिलेख पटल**।
+
+    संपर्क: library@csjmu.ac.in
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/research-sypport/
+  followups:
+  - plagiarism
+  - theses
+  - irins
+- id: plagiarism
+  topic: Plagiarism check
+  topic_hi: प्लेजरिज़्म जाँच
+  questions:
+  - How to check plagiarism
+  - Plagiarism checking service
+  - DrillBit
+  - Where to get similarity report
+  - प्लेजरिज़्म कैसे चेक करें
+  - thesis ki similarity check
+  keywords:
+  - plagiarism
+  - drillbit
+  - similarity
+  - turnitin
+  - report
+  answer_en: 'The library provides plagiarism checking with the subscribed **DrillBit** software. Fill the **Plagiarism Report form** (https://csjmu.ac.in/centrallibrary/wp-content/uploads/2026/06/plagiarism-2026.doc) and read the **Plagiarism Notice** on the Downloads page, then contact the library at library@csjmu.ac.in. User guides are at drillbitplagiarism.com/userGuides. Theses already on Shodhganga can be checked at shodhganga.inflibnet.ac.in.
+
+    '
+  answer_hi: 'पुस्तकालय सदस्यता प्राप्त **DrillBit** सॉफ़्टवेयर से प्लेजरिज़्म जाँच की सुविधा देता है। **प्लेजरिज़्म रिपोर्ट फॉर्म** (https://csjmu.ac.in/centrallibrary/wp-content/uploads/2026/06/plagiarism-2026.doc) भरें, डाउनलोड पेज पर दी **सूचना** पढ़ें और library@csjmu.ac.in पर पुस्तकालय से संपर्क करें। गाइड: drillbitplagiarism.com/userGuides। शोधगंगा पर उपलब्ध थीसिस shodhganga.inflibnet.ac.in पर जाँची जा सकती हैं।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/research-sypport/
+  followups:
+  - forms
+  - theses
+- id: theses
+  topic: Theses & Shodhganga
+  topic_hi: थीसिस व शोधगंगा
+  questions:
+  - Where can I find theses
+  - How to access PhD thesis
+  - Shodhganga
+  - How to submit my thesis
+  - ETD submission
+  - थीसिस कहाँ मिलेगी
+  - thesis kaise jama kare
+  keywords:
+  - thesis
+  - theses
+  - dissertation
+  - shodhganga
+  - etd
+  - phd
+  - submit
+  answer_en: 'The library has **10,345+ theses**. Hard copies of awarded theses are kept in the Theses Section (restricted for general users); soft copies are on **Shodhganga**: http://ietd.inflibnet.ac.in/ (organised by subject and year).
+
+    **Submitting your thesis:** research scholars must submit a PDF soft copy prepared as per the Shodhganga thesis submission guidelines (format and file-naming rules). Submissions that do not follow the format are not accepted. Guidance: library@csjmu.ac.in.
+
+    '
+  answer_hi: 'पुस्तकालय में **10,345+ शोध-प्रबंध** हैं। पुरस्कृत शोध-प्रबंधों की हार्ड कॉपी थीसिस अनुभाग में हैं (सामान्य उपयोगकर्ताओं के लिए प्रतिबंधित); सॉफ्ट कॉपी **शोधगंगा** पर हैं: http://ietd.inflibnet.ac.in/ (विषय व वर्ष के अनुसार)।
+
+    **थीसिस जमा करना:** शोधार्थी शोधगंगा दिशानिर्देशों (प्रारूप व फ़ाइल-नाम नियम) के अनुसार PDF सॉफ्ट कॉपी जमा करें। प्रारूप का पालन न करने वाली प्रतियाँ स्वीकार नहीं की जातीं। मार्गदर्शन: library@csjmu.ac.in
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/research-sypport/
+  followups:
+  - plagiarism
+  - research_support
+- id: irins
+  topic: IRINS
+  topic_hi: IRINS
+  questions:
+  - What is IRINS
+  - CSJMU research profile portal
+  - IRINS क्या है
+  keywords:
+  - irins
+  - research information
+  - inflibnet
+  - profile
+  answer_en: '**IRINS (Indian Research Information Network System)** is a web service of the INFLIBNET Centre (UGC) that lets institutions collect, organise and showcase their scholarly activity and research networks. The CSJMU portal is https://csjmu.irins.org/.
+
+    '
+  answer_hi: '**IRINS (इंडियन रिसर्च इन्फॉर्मेशन नेटवर्क सिस्टम)** INFLIBNET केंद्र (UGC) की वेब सेवा है, जिससे संस्थान अपनी शोध गतिविधियों और नेटवर्क को संगठित व प्रदर्शित करते हैं। सीएसजेएमयू पोर्टल: https://csjmu.irins.org/
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/irins/
+  followups:
+  - research_support
+- id: open_access
+  topic: Open access resources
+  topic_hi: ओपन एक्सेस संसाधन
+  questions:
+  - Free e-books
+  - Open access journals
+  - National Digital Library
+  - Free online resources
+  - मुफ्त ई-बुक्स
+  keywords:
+  - open access
+  - free
+  - ndl
+  - ndli
+  - up higher education digital library
+  - doaj
+  answer_en: 'Free resources recommended by the library:
+
+    - National Digital Library of India – https://ndl.iitkgp.ac.in
+
+    - Uttar Pradesh Higher Education Digital Library – https://heecontent.upsdc.gov.in/
+
+    - Shodhganga e-theses – http://ietd.inflibnet.ac.in/
+
+    - INFLIBNET – https://www.inflibnet.ac.in
+
+    - Directory of Open Access Journals (DOAJ), South Asia Archive, World e-Book Library
+
+    The website also has pages for Open Access e-books, e-databases, journals and institutional repositories: https://csjmu.ac.in/centrallibrary/open-access-e-resources/
+
+    '
+  answer_hi: 'पुस्तकालय द्वारा सुझाए गए निःशुल्क संसाधन:
+
+    - नेशनल डिजिटल लाइब्रेरी ऑफ इंडिया – https://ndl.iitkgp.ac.in
+
+    - उत्तर प्रदेश उच्च शिक्षा डिजिटल लाइब्रेरी – https://heecontent.upsdc.gov.in/
+
+    - शोधगंगा ई-थीसिस – http://ietd.inflibnet.ac.in/
+
+    - INFLIBNET – https://www.inflibnet.ac.in
+
+    - DOAJ, South Asia Archive, World e-Book Library
+
+    ओपन एक्सेस ई-बुक, ई-डेटाबेस, जर्नल और रिपॉजिटरी के पेज: https://csjmu.ac.in/centrallibrary/open-access-e-resources/
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/open-access-e-resources/
+  followups:
+  - eresources
+  - remote_access
+- id: pwd_lab
+  topic: Lab for persons with disabilities
+  topic_hi: दिव्यांगजन लैब
+  questions:
+  - Facilities for blind students
+  - PWD lab
+  - Divyang students facilities
+  - Braille in library
+  - दिव्यांग छात्रों के लिए सुविधा
+  - pwd lab
+  - divyang lab
+  - braille
+  - where is the braille embosser
+  - lab for blind students
+  - audio visual lab
+  - how to book the pwd lab
+  - दिव्यांग लैब
+  - ब्रेल
+  keywords:
+  - pwd
+  - disability
+  - divyang
+  - blind
+  - braille
+  - assistive
+  - dyslexia
+  answer_en: 'The library has an **Audio-Visual Lab for Persons with Disabilities** with: Braille-to-text and text-to-Braille software (Indian languages and English), screen reader and book-reading software with scanner, Braille embosser (Index Basic-D), a paperless Braille display, video magnifier, Lex cam for dyslexic users, Braille mathematics and science books, hands-free voice control and adaptive devices such as a one-hand keyboard, foot-paddle mouse, large-print keyboard and mouse magnifier.
+
+
+
+    The lab is inside the Central Library; ask at the Membership counter at the main entrance, or email library@csjmu.ac.in to book a session. Library staff will assist you to the lab.'
+  answer_hi: 'पुस्तकालय में **दिव्यांगजनों के लिए ऑडियो-विज़ुअल लैब** है, जिसमें: ब्रेल-से-टेक्स्ट व टेक्स्ट-से-ब्रेल सॉफ़्टवेयर (भारतीय भाषाएँ व अंग्रेज़ी), स्क्रीन रीडर व स्कैनर सहित बुक-रीडिंग सॉफ़्टवेयर, ब्रेल एम्बॉसर (Index Basic-D), पेपरलेस ब्रेल डिस्प्ले, वीडियो मैग्नीफायर, डिस्लेक्सिक उपयोगकर्ताओं हेतु Lex कैम, ब्रेल गणित व विज्ञान पुस्तकें, हैंड्स-फ्री वॉइस कंट्रोल और एक-हाथ कीबोर्ड, फुट-पैडल माउस, बड़े अक्षरों वाला कीबोर्ड जैसे सहायक उपकरण हैं।
+
+
+
+    यह प्रयोगशाला केंद्रीय पुस्तकालय के भीतर है; मुख्य द्वार पर सदस्यता काउंटर पर पूछें, या सत्र बुक करने के लिए library@csjmu.ac.in पर ईमेल करें। पुस्तकालय स्टाफ आपको लैब तक पहुँचाने में सहायता करेगा।'
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - services
+  - contact
+  - accessibility
+- id: wifi
+  topic: Wi-Fi
+  topic_hi: वाई-फाई
+  questions:
+  - Is Wi-Fi available in the library
+  - How to connect to library wifi
+  - लाइब्रेरी में वाई-फाई है क्या
+  - wifi kaise connect kare
+  keywords:
+  - wifi
+  - wi-fi
+  - internet
+  - network
+  answer_en: 'Yes. The library is Wi-Fi enabled with high-speed internet, so members can use e-journals, e-theses and the OPAC on their own laptops, tablets and phones. For connection or login help, ask at the Computer Section (ground floor) or email library@csjmu.ac.in.
+
+    '
+  answer_hi: 'हाँ। पुस्तकालय में हाई-स्पीड वाई-फाई है, जिससे सदस्य अपने लैपटॉप, टैबलेट और फोन पर ई-जर्नल, ई-थीसिस और OPAC का उपयोग कर सकते हैं। कनेक्शन या लॉगिन में सहायता के लिए कंप्यूटर अनुभाग (भूतल) से पूछें या library@csjmu.ac.in पर लिखें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - digital_library
+  - remote_access
+- id: digital_library
+  topic: Digital library & internet cubicles
+  topic_hi: डिजिटल लाइब्रेरी
+  questions:
+  - Is there internet facility in the library
+  - Computer cubicles
+  - Where can I use a computer in the library
+  - कंप्यूटर कहाँ इस्तेमाल कर सकते हैं
+  keywords:
+  - digital library
+  - cubicle
+  - internet
+  - computers
+  answer_en: 'The Digital Library and Internet section has **20 customised cubicles for 40 users at a time**, with internet access and full-text journals, books and thesis archives. Library computers are for academic use only.
+
+    '
+  answer_hi: 'डिजिटल लाइब्रेरी व इंटरनेट अनुभाग में **एक समय में 40 उपयोगकर्ताओं के लिए 20 क्यूबिकल** हैं, जिनमें इंटरनेट तथा पूर्ण-पाठ जर्नल, पुस्तकें व थीसिस संग्रह उपलब्ध हैं। पुस्तकालय के कंप्यूटर केवल शैक्षणिक उपयोग के लिए हैं।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - computer_lab_rules
+  - wifi
+- id: photocopy
+  topic: Photocopy / reprography
+  topic_hi: फोटोकॉपी
+  questions:
+  - Is photocopy available
+  - Xerox facility
+  - Printing in the library
+  - फोटोकॉपी की सुविधा है क्या
+  keywords:
+  - photocopy
+  - xerox
+  - reprographic
+  - print
+  - scan
+  answer_en: 'Yes, the library has a reprographic (photocopy) facility. Fill the Photocopy/Xerox Indent form: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/06/Xerox_Indent_Form.pdf. Charges, if any, are not listed on the website; please ask at the counter.
+
+    '
+  answer_hi: 'हाँ, पुस्तकालय में फोटोकॉपी सुविधा है। फोटोकॉपी इंडेंट फॉर्म भरें: https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/06/Xerox_Indent_Form.pdf। शुल्क वेबसाइट पर नहीं दिया गया है; कृपया काउंटर पर पूछें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/downloads/
+  followups:
+  - forms
+  - services
+- id: opac_help
+  topic: How to search the catalogue (OPAC)
+  topic_hi: कैटलॉग (OPAC) में खोज
+  questions:
+  - How to search for a book
+  - What is OPAC
+  - Web OPAC link
+  - How do I find where a book is kept
+  - किताब कैसे खोजें
+  - book kaise dhundhe
+  keywords:
+  - opac
+  - catalogue
+  - catalog
+  - search
+  - find
+  - locate
+  - shelf
+  answer_en: 'You can search the live catalogue right here: type a title, author or subject, for example *books on machine learning*, *books by Kotler* or *accession 150806*, and I will show the copies, shelf location and whether they are available. The full Web OPAC (with membership status and dues) is at http://172.22.124.11/webopac/ on the campus network.
+
+    '
+  answer_hi: 'आप यहीं लाइव कैटलॉग खोज सकते हैं: शीर्षक, लेखक या विषय लिखें, जैसे *machine learning पर किताबें*, *Kotler की किताबें* या *accession 150806*; मैं प्रतियाँ, शेल्फ स्थान और उपलब्धता दिखाऊँगा। पूर्ण वेब OPAC (सदस्यता स्थिति व बकाया सहित) परिसर नेटवर्क पर http://172.22.124.11/webopac/ पर है।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - borrow_limits
+  - my_account
+- id: my_account
+  topic: My issued books & dues
+  topic_hi: मेरी इश्यू पुस्तकें व बकाया
+  questions:
+  - Which books are issued to me
+  - My due date
+  - Do I have any fine
+  - Check my account
+  - मेरी कौन सी किताबें इश्यू हैं
+  - meri books kab jama karni hai
+  keywords:
+  - my books
+  - my account
+  - due date
+  - issued to me
+  - dues
+  - pending
+  answer_en: 'I can show the books issued on your card, their due dates and any dues. Click **Member login** and verify with your library member code and the mobile number or email registered with the library. Your details are read live from the library system and are shown only to you.
+
+    '
+  answer_hi: 'मैं आपके कार्ड पर इश्यू पुस्तकें, उनकी नियत तिथि और बकाया दिखा सकता हूँ। **सदस्य लॉगिन** पर क्लिक करें और अपने सदस्य कोड तथा पुस्तकालय में पंजीकृत मोबाइल नंबर या ईमेल से सत्यापन करें। आपका विवरण पुस्तकालय प्रणाली से सीधे पढ़ा जाता है और केवल आपको दिखाया जाता है।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - fines
+  - renewal
+- id: contact
+  topic: Contact the library
+  topic_hi: पुस्तकालय से संपर्क
+  questions:
+  - How to contact the library
+  - Library email
+  - Library phone number
+  - Where is the library located
+  - पुस्तकालय से संपर्क कैसे करें
+  - library ka email
+  keywords:
+  - contact
+  - email
+  - phone
+  - address
+  - location
+  - reach
+  answer_en: '**Email:** library@csjmu.ac.in
+
+    **Website:** https://csjmu.ac.in/centrallibrary
+
+    **Location:** Central Library building, Chhatrapati Shahu Ji Maharaj University campus, Kalyanpur, Kanpur. The Membership and Circulation counters are at the main entrance gate of the main building.
+
+    A phone number is not listed on the library website; please use email or visit the counters during working hours.
+
+    '
+  answer_hi: '**ईमेल:** library@csjmu.ac.in
+
+    **वेबसाइट:** https://csjmu.ac.in/centrallibrary
+
+    **स्थान:** केंद्रीय पुस्तकालय भवन, छत्रपति शाहू जी महाराज विश्वविद्यालय परिसर, कल्याणपुर, कानपुर। सदस्यता व सर्कुलेशन काउंटर मुख्य भवन के मुख्य द्वार पर हैं।
+
+    पुस्तकालय की वेबसाइट पर फोन नंबर नहीं दिया गया है; कृपया ईमेल करें या कार्य समय में काउंटर पर आएँ।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/e-resources/
+  followups:
+  - timings
+  - staff
+- id: staff
+  topic: Library staff
+  topic_hi: पुस्तकालय स्टाफ
+  questions:
+  - Who is the librarian
+  - Library staff
+  - Name of the university librarian
+  - Deputy librarian
+  - लाइब्रेरियन कौन हैं
+  - पुस्तकालय के कर्मचारी
+  keywords:
+  - librarian
+  - staff
+  - deputy
+  - assistant librarian
+  - cataloguer
+  - attendant
+  answer_en: '- **University Librarian:** Prof. (Dr.) Ashish Srivastava
+
+    - **Deputy Librarian:** Dr. Shweta Pandey
+
+    - **Assistant Librarian:** Dr. Ravi Shukla
+
+    - Cataloguers: Shishir Yadav, Surdeep Chandan
+
+    - Senior Assistant: Hari Shanker Sahu
+
+    - Book Attendants: Ranjana Pandey, B.P. Shukla
+
+    - Library Attendant: Amol Kumar Yadav
+
+    Staff page: https://csjmu.ac.in/centrallibrary/staff/
+
+    '
+  answer_hi: '- **विश्वविद्यालय पुस्तकालयाध्यक्ष:** प्रो. (डॉ.) आशीष श्रीवास्तव
+
+    - **उप पुस्तकालयाध्यक्ष:** डॉ. श्वेता पाण्डेय
+
+    - **सहायक पुस्तकालयाध्यक्ष:** डॉ. रवि शुक्ला
+
+    - कैटलॉगर: शिशिर यादव, सुरदीप चंदन
+
+    - वरिष्ठ सहायक: हरि शंकर साहू
+
+    - बुक अटेंडेंट: रंजना पाण्डेय, बी.पी. शुक्ला
+
+    - लाइब्रेरी अटेंडेंट: अमोल कुमार यादव
+
+    स्टाफ पेज: https://csjmu.ac.in/centrallibrary/staff/
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/staff/
+  followups:
+  - contact
+  - sections
+- id: book_recommendation
+  topic: Recommend a book for purchase
+  topic_hi: पुस्तक अनुशंसा
+  questions:
+  - How to recommend a book for the library
+  - Suggest a book purchase
+  - Acquisition request
+  - नई किताब मँगाने का अनुरोध
+  keywords:
+  - recommend
+  - purchase
+  - acquisition
+  - suggest
+  - new book
+  answer_en: 'Books are purchased by the Acquisition Section (ground floor) on the recommendation of faculty members, forwarded by the Head of Department. Use the **Book recommendation form**: https://drive.google.com/file/d/1-uni5Ur0p9ai9vqtXJphFvZFEDqW0axU/view and submit it through your department.
+
+    '
+  answer_hi: 'पुस्तकें अधिग्रहण अनुभाग (भूतल) द्वारा शिक्षकों की अनुशंसा पर, विभागाध्यक्ष के माध्यम से खरीदी जाती हैं। **पुस्तक अनुशंसा फॉर्म** भरें: https://drive.google.com/file/d/1-uni5Ur0p9ai9vqtXJphFvZFEDqW0axU/view और अपने विभाग के माध्यम से जमा करें।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-sections/
+  followups:
+  - forms
+  - sections
+- id: nitya_soochna
+  topic: e-News clipping (Nitya Soochna)
+  topic_hi: ई-न्यूज़ क्लिपिंग (नित्य सूचना)
+  questions:
+  - What is Nitya Soochna
+  - News clipping service
+  - University news from newspapers
+  - नित्य सूचना क्या है
+  keywords:
+  - nitya soochna
+  - news
+  - clipping
+  - newspaper
+  - press
+  answer_en: '**Nitya Soochna** is the library''s AI-enabled e-News Clipping Service. Every morning it scans the Kanpur editions of leading Hindi newspapers, cuts out the news about CSJMU and compiles it into a PDF report that is emailed to University officers, organised newspaper-wise and date-wise. It was inaugurated by the Vice-Chancellor on 9 October 2026 and developed under the guidance of the University Librarian.
+
+    '
+  answer_hi: '**नित्य सूचना** पुस्तकालय की एआई आधारित ई-न्यूज़ क्लिपिंग सेवा है। हर सुबह यह प्रमुख हिन्दी समाचार पत्रों के कानपुर संस्करण स्कैन करती है, सीएसजेएमयू से जुड़ी खबरें काटती है और समाचार पत्र-वार व तिथि-वार PDF रिपोर्ट बनाकर विश्वविद्यालय अधिकारियों को ईमेल करती है। इसका उद्घाटन कुलपति ने 9 अक्टूबर 2026 को किया; इसे विश्वविद्यालय पुस्तकालयाध्यक्ष के मार्गदर्शन में विकसित किया गया।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/e-news-papers-clipping-services/
+  followups:
+  - services
+- id: periodicals
+  topic: Newspapers & magazines
+  topic_hi: समाचार पत्र व पत्रिकाएँ
+  questions:
+  - Which newspapers are available
+  - Magazines in the library
+  - PressReader
+  - अखबार कहाँ पढ़ सकते हैं
+  keywords:
+  - newspaper
+  - magazine
+  - periodical
+  - pressreader
+  - journal
+  answer_en: 'The Periodicals Section keeps the subscribed magazines and newspapers. E-newspapers and e-magazines are available through **PressReader**. Newspapers and magazines cannot be taken out of the library.
+
+    '
+  answer_hi: 'पत्रिका अनुभाग में सदस्यता प्राप्त पत्रिकाएँ और समाचार पत्र रखे जाते हैं। ई-समाचार पत्र व ई-पत्रिकाएँ **PressReader** पर उपलब्ध हैं। समाचार पत्र और पत्रिकाएँ पुस्तकालय से बाहर नहीं ले जा सकते।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/library-sections/
+  followups:
+  - sections
+  - nitya_soochna
+- id: events
+  topic: Events & gallery
+  topic_hi: कार्यक्रम व गैलरी
+  questions:
+  - Library events
+  - Workshops in the library
+  - Library gallery photos
+  - पुस्तकालय के कार्यक्रम
+  keywords:
+  - events
+  - workshop
+  - seminar
+  - exhibition
+  - gallery
+  - photos
+  answer_en: 'The library organises awareness programmes, talks, workshops and exhibitions. See the Events page https://csjmu.ac.in/centrallibrary/events-and-activities/ and the Gallery https://csjmu.ac.in/centrallibrary/gallery/.
+
+    '
+  answer_hi: 'पुस्तकालय जागरूकता कार्यक्रम, व्याख्यान, कार्यशालाएँ और प्रदर्शनियाँ आयोजित करता है। कार्यक्रम पेज: https://csjmu.ac.in/centrallibrary/events-and-activities/ और गैलरी: https://csjmu.ac.in/centrallibrary/gallery/
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/events-and-activities/
+  followups:
+  - services
+- id: rare_books
+  topic: Indian rare books
+  topic_hi: दुर्लभ पुस्तकें
+  questions:
+  - Rare books collection
+  - Indian rare books
+  - दुर्लभ पुस्तकें
+  keywords:
+  - rare
+  - old books
+  - heritage
+  answer_en: 'The library maintains a collection of Indian rare books. Details are on https://csjmu.ac.in/centrallibrary/indian-rare-books/. Rare books are consulted inside the library only.
+
+    '
+  answer_hi: 'पुस्तकालय में भारतीय दुर्लभ पुस्तकों का संग्रह है। विवरण: https://csjmu.ac.in/centrallibrary/indian-rare-books/। दुर्लभ पुस्तकें केवल पुस्तकालय के भीतर ही पढ़ी जा सकती हैं।
+
+    '
+  source: https://csjmu.ac.in/centrallibrary/indian-rare-books/
+  followups:
+  - collection
+  - reference_rule
+- id: accessibility
+  topic: Accessibility options (PwD)
+  topic_hi: सुगम्यता विकल्प (दिव्यांगजन)
+  questions:
+  - accessibility
+  - screen reader
+  - read aloud
+  - voice input
+  - high contrast
+  - large text
+  - dyslexia font
+  - how to use with NVDA
+  - blind user help
+  - mujhe padh kar sunao
+  - बड़े अक्षर
+  - पढ़कर सुनाओ
+  - सुगम्यता
+  keywords:
+  - accessibility
+  - screen reader
+  - nvda
+  - jaws
+  - talkback
+  - read aloud
+  - speak
+  - voice
+  - contrast
+  - large text
+  - font size
+  - dyslexia
+  - keyboard
+  - pwd
+  - divyang
+  - सुगम्यता
+  - दिव्यांग
+  answer_en: 'This assistant is built for everyone. Open **♿ Accessibility** in the header to:
+
+    - **Read answers aloud** in English or Hindi (or press 🔊 on any reply)
+
+    - **Speak your question** with the 🎤 button next to the typing box (Chrome/Edge)
+
+    - Increase **text size** up to 140%, switch to **high contrast** (white or yellow on black), use an **easy-read font**, or **reduce motion**
+
+
+    Everything also works with the keyboard alone and with screen readers (NVDA, JAWS, Narrator, TalkBack). Press **Tab** to move, **Enter** to activate, **Esc** to close. Full details: /accessibility'
+  answer_hi: 'यह सहायक सभी के लिए बनाया गया है। हेडर में **♿ सुगम्यता** खोलें:
+
+    - उत्तर **पढ़कर सुनें**, हिंदी या अंग्रेज़ी में (या किसी भी उत्तर पर 🔊 दबाएँ)
+
+    - टाइप बॉक्स के पास 🎤 दबाकर **अपना प्रश्न बोलें** (Chrome/Edge)
+
+    - **अक्षर आकार** 140% तक बढ़ाएँ, **उच्च कंट्रास्ट** (काले पर सफ़ेद या पीला), **सरल पठन फ़ॉन्ट**, या **गति कम करें**
+
+
+    सब कुछ केवल कीबोर्ड और स्क्रीन रीडर (NVDA, JAWS, Narrator, TalkBack) से भी चलता है। **Tab** से आगे बढ़ें, **Enter** से चुनें, **Esc** से बंद करें। पूरा विवरण: /accessibility'
+  source: https://csjmu.ac.in/centrallibrary/library-services/
+  followups:
+  - pwd_lab
+  - timings
+  - my_account

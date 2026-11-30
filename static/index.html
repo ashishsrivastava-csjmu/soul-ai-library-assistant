@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central Library AI Assistant · CSJMU Kanpur</title>
+<link rel="icon" href="/static/favicon.ico">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/login.css">
+<link rel="stylesheet" href="/static/a11y.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="top" role="banner">
+    <img src="/static/logo-left.png" alt="Chhatrapati Shahu Ji Maharaj University emblem" class="logo">
+    <div class="brand">
+      <div class="uni">Chhatrapati Shahu Ji Maharaj University, Kanpur</div>
+      <h1 class="title">Central Library <span>AI Assistant &amp; Live OPAC</span></h1>
+    </div>
+    <nav class="tools" aria-label="Account and settings">
+      <span id="status" class="status" role="status" aria-live="polite"><i aria-hidden="true"></i><b>…</b></span>
+      <div class="lang" role="group" aria-label="Language / भाषा">
+        <button data-lang="en" class="on" aria-pressed="true" lang="en">EN</button><button data-lang="hi" aria-pressed="false" lang="hi" aria-label="हिंदी">हिं</button>
+      </div>
+      <span id="a11ySlot"></span>
+      <a href="/me" id="myLibBtn" class="btn" title="Everything about your library account at a glance">📚 My Library</a>
+      <button id="loginBtn" class="btn gold">Member login</button>
+      <button id="staffBtn" class="btn" title="Library staff">Staff</button>
+    </nav>
+  </header>
+
+  <main id="chat" class="chat" role="log" aria-live="polite" aria-relevant="additions" aria-label="Conversation with the library assistant"></main>
+
+  <nav id="chips" class="chips" aria-label="Suggested questions"></nav>
+
+  <form id="form" class="composer" autocomplete="off" role="search" aria-label="Ask the assistant">
+    <label for="input" class="sr-only">Your question</label>
+    <input id="input" type="text" placeholder="Ask about the library, or search a book… / पुस्तकालय के बारे में पूछें या किताब खोजें…" maxlength="500" autocomplete="off" enterkeyhint="send">
+    <span id="micSlot"></span>
+    <button type="submit" class="btn send" aria-label="Send question">➤</button>
+  </form>
+  <footer class="note" role="contentinfo">Answers come only from the <a href="https://csjmu.ac.in/centrallibrary" target="_blank" rel="noopener">Central Library website</a> and the live library system (SOUL). Web search is used only when you ask for it. · <a href="https://github.com/REPLACE_WITH_YOUR_ACCOUNT/soul-ai-library-assistant" target="_blank" rel="noopener">SOUL AI · AGPL-3.0 · Source code</a></footer>
+</div>
+
+<!-- member / staff login modal (shared widget: static/login.js) -->
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <div class="card">
+    <h2 id="loginTitle" class="sr-only">Login</h2>
+    <div id="loginBox"></div>
+    <div class="row"><button id="loginCancel" class="btn">Cancel</button></div>
+  </div>
+</div>
+<script src="/static/a11y.js"></script>
+<script src="/static/login.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

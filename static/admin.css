@@ -1,0 +1,33 @@
+/*
+ SOUL AI - Smart Library Assistant: AI assistant and live OPAC for libraries running SOUL
+ Copyright (C) 2025-2026 Ashish Kumar Srivastava, Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur
+ SPDX-License-Identifier: AGPL-3.0-or-later
+
+ This program is free software: you can redistribute it and/or modify it under the terms of the
+ GNU Affero General Public License as published by the Free Software Foundation, either version 3
+ of the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY;
+ see the LICENSE file for details.
+*/
+.who{color:#cfe3ff;font-size:13px;align-self:center}
+.wrap-sm select{padding:10px;border:1.5px solid var(--line);border-radius:10px;font-size:14px;background:#fff}
+.form label{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+.form input,.form select{display:block;width:100%;margin-top:4px;padding:10px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.form button{margin-top:14px}
+.rolehelp{margin-top:14px;line-height:1.6}
+.prob{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;background:#fff3d6;color:#8a5d00;margin:1px 2px 1px 0;font-weight:700}
+.prob.ok{background:#e4f6ec;color:var(--green)}
+.badge-off{background:#fbe8ec;color:var(--red);font-size:11px;padding:2px 8px;border-radius:10px;font-weight:700}
+.badge-on{background:#e4f6ec;color:var(--green);font-size:11px;padding:2px 8px;border-radius:10px;font-weight:700}
+.drawer{position:fixed;inset:0;background:rgba(10,37,64,.5);display:flex;justify-content:flex-end;z-index:20}
+.drawer-card{background:#fff;width:100%;max-width:560px;height:100%;overflow:auto;padding:22px 24px;position:relative;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
+.drawer-card .close{position:absolute;right:14px;top:14px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;font-size:14px;margin:12px 0}
+.kv dt{color:var(--muted)}.kv dd{word-break:break-word}
+.editbox{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fbfcfe;margin-top:14px}
+.editbox h4{color:var(--navy);margin-bottom:6px}
+.log{font-family:Consolas,monospace;font-size:12.5px;white-space:pre-wrap;line-height:1.5;max-height:60vh;overflow:auto}
+.ok-note{color:var(--green);font-size:13px;margin-top:8px}
+@media print{.tabs,.searchbar,.filters,.tools{display:none!important}}
+.editbox label{display:block;font-size:13px;margin-top:10px}
+.editbox input{display:block;width:100%;margin-top:4px;padding:10px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.editbox .err{margin-top:10px}

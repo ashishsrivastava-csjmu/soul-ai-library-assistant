@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central Library · Digital Services</title>
+<link rel="icon" href="/static/favicon.ico">
+<link rel="stylesheet" href="/static/a11y.css">
+<style>
+:root{--navy:#0b2545;--gold:#e0a800;--ink:#17202a;--mut:#5b6774;--bg:#f3f5f8;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:16px;padding:14px 0}
+.top img{height:62px;width:62px;border-radius:50%;background:#fff;padding:3px}
+.top .uni{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.top h1{margin:2px 0 0;font-size:24px}
+.top h1 span{color:var(--gold)}
+.top .hi{font-size:15px;opacity:.9}
+.top .right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid rgba(255,255,255,.4);border-radius:8px;overflow:hidden}
+.lang button{background:transparent;color:#fff;border:0;padding:8px 12px;font-weight:700;cursor:pointer;min-height:40px}
+.lang button.on{background:var(--gold);color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:10px 16px;font-weight:700;text-decoration:none;cursor:pointer;border:2px solid transparent;font-size:15px;min-height:44px}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.line{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{text-align:center;padding:34px 0 10px}
+.hero h2{margin:0;font-size:30px;color:var(--navy)}
+.hero p{margin:8px 0 0;color:var(--mut);font-size:17px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:24px 0}
+.tile{background:var(--card);border-radius:18px;padding:28px;box-shadow:0 8px 30px rgba(11,37,69,.08);border-top:6px solid var(--navy);display:flex;flex-direction:column;gap:14px;min-height:330px}
+.tile.news{border-top-color:#b7322c}
+.tile .ic{font-size:44px;line-height:1}
+.tile h3{margin:0;font-size:24px;color:var(--navy)}
+.tile h3 small{display:block;font-size:16px;font-weight:500;color:var(--mut);margin-top:3px}
+.tile p{margin:0;color:var(--ink);font-size:15.5px;line-height:1.5}
+.status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut)}
+.dot{width:10px;height:10px;border-radius:50%;background:#9aa4af;flex:none}
+.dot.ok{background:#2e9e4f;box-shadow:0 0 0 3px rgba(46,158,79,.2)}
+.dot.amber{background:#e0a800;box-shadow:0 0 0 3px rgba(224,168,0,.2)}
+.dot.bad{background:#c0392b;box-shadow:0 0 0 3px rgba(192,57,43,.2)}
+.actions{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:6px 0 26px}
+.cell{background:#fff;border-radius:14px;padding:14px 16px;border:1px solid #e3e8ef}
+.cell b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin-bottom:6px}
+.cell span{font-size:16px;color:var(--navy);font-weight:600}
+.cell a{color:var(--navy)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 0 28px}
+.kiosk{background:#fff8e1;border:1px solid var(--gold);border-radius:12px;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;font-size:15px;margin:0 0 22px;flex-wrap:wrap}
+.ih{font-size:22px;color:var(--navy);margin:6px 0 12px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 0 24px}
+.icard{background:#fff;border-radius:16px;padding:18px 20px;border:1px solid #e3e8ef}
+.icard h4{margin:0 0 10px;font-size:18px;color:var(--navy)}
+.icard ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.55}
+.icard li{margin-bottom:6px}
+.icard a{color:#0b4f9c}
+.icard .more{display:inline-block;margin-top:8px;font-weight:600;color:var(--navy);text-decoration:none}
+.icard .more:hover{text-decoration:underline}
+[data-hi]{display:none}
+html[lang=hi] [data-hi]{display:revert}
+html[lang=hi] [data-en]{display:none}
+@media (max-width:760px){.tiles,.strip,.info{grid-template-columns:1fr}.top h1{font-size:20px}.top .right .btn{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <img src="/static/logo-left.png" alt="">
+  <div><div class="uni">Chhatrapati Shahu Ji Maharaj University, Kanpur</div>
+    <h1><span data-en>Central Library <span>Digital Services</span></span><span data-hi>केंद्रीय पुस्तकालय <span>डिजिटल सेवाएँ</span></span></h1>
+    <div class="hi"><span data-en>केंद्रीय पुस्तकालय · डिजिटल सेवाएँ</span><span data-hi>Central Library · Digital Services</span></div></div>
+  <div class="right"><div class="lang" role="group" aria-label="Language"><button id="l-en" type="button">EN</button><button id="l-hi" type="button">हिं</button></div>
+    <a class="btn ghost" href="/me">📚 <span data-en>My Library</span><span data-hi>मेरा पुस्तकालय</span></a><a class="btn gold" href="/admin"><span data-en>Staff</span><span data-hi>स्टाफ</span></a></div>
+</div></header>
+
+<main class="wrap" id="main">
+  <div class="hero"><h2><span data-en>Namaste! What would you like to do today?</span><span data-hi>नमस्ते! आज आप क्या करना चाहेंगे?</span></h2><p><span data-en>नमस्ते! आज आप क्या करना चाहेंगे?</span><span data-hi>Namaste! What would you like to do today?</span></p></div>
+
+  <div class="tiles">
+    <section class="tile" aria-labelledby="t1">
+      <div class="ic" aria-hidden="true">🤖</div>
+      <h3 id="t1"><span data-en>AI Library Assistant &amp; Live OPAC <small>एआई पुस्तकालय सहायक और लाइव ओपैक</small></span><span data-hi>एआई पुस्तकालय सहायक और लाइव ओपैक <small>AI Library Assistant &amp; Live OPAC</small></span></h3>
+      <p><span data-en>Ask anything about the library, search the books live, check availability, hours, membership and e-resources — in English or Hindi, by typing or by voice.</span><span data-hi>पुस्तकालय के बारे में कुछ भी पूछें, किताबें लाइव खोजें, उपलब्धता, समय, सदस्यता और ई-संसाधन जानें — हिंदी या अंग्रेज़ी में, लिखकर या बोलकर।</span></p>
+      <div class="status"><span class="dot" id="d-soul"></span><span id="s-soul"><span data-en>Checking the library system…</span><span data-hi>पुस्तकालय प्रणाली जाँची जा रही है…</span></span></div>
+      <div class="actions"><a class="btn navy" href="/">💬 <span data-en>Ask the assistant</span><span data-hi>सहायक से पूछें</span></a><a class="btn line" href="/me">📚 <span data-en>My Library · मेरा पुस्तकालय</span><span data-hi>मेरा पुस्तकालय · My Library</span></a></div>
+    </section>
+
+    <section class="tile news" aria-labelledby="t2">
+      <div class="ic" aria-hidden="true">📰</div>
+      <h3 id="t2"><span data-en>Nitya Soochna <small>नित्य सूचना — दैनिक समाचार क्लिपिंग सेवा</small></span><span data-hi>नित्य सूचना <small>Nitya Soochna — daily news clipping service</small></span></h3>
+      <p><span data-en>Daily clippings on CSJM University, higher education and Kanpur from Dainik Jagran, Amar Ujala, Hindustan, Amrit Vichar and i-Next — collected every morning and compiled into one PDF.</span><span data-hi>दैनिक जागरण, अमर उजाला, हिन्दुस्तान, अमृत विचार और आई-नेक्स्ट से सीएसजेएम विश्वविद्यालय, उच्च शिक्षा और कानपुर की दैनिक क्लिपिंग — हर सुबह एकत्र कर एक पीडीएफ में संकलित।</span></p>
+      <div class="status"><span class="dot" id="d-news"></span><span id="s-news"><span data-en>Checking today's report…</span><span data-hi>आज की रिपोर्ट जाँची जा रही है…</span></span></div>
+      <div class="actions"><a class="btn navy" id="a-news" href="#">📰 <span data-en>Open Nitya Soochna</span><span data-hi>नित्य सूचना खोलें</span></a><a class="btn line" id="a-pdf" href="#" hidden>⬇ <span data-en>Today's PDF</span><span data-hi>आज की पीडीएफ</span></a></div>
+    </section>
+  </div>
+
+  <div class="kiosk">🎙 <span data-en><b>Talk instead of typing:</b> open the assistant, switch on <b>Hands-free</b> once, then simply say <b>“hello library”</b> and ask your question.</span><span data-hi><b>लिखने की जगह बोलिए:</b> सहायक खोलें, एक बार <b>हैंड्स-फ़्री</b> चालू करें, फिर बस कहिए <b>“नमस्ते”</b> और अपना प्रश्न पूछें।</span>
+    <a class="btn navy" href="/?handsfree=1">🎙 <span data-en>Start voice assistant</span><span data-hi>आवाज़ सहायक शुरू करें</span></a></div>
+
+  <h2 class="ih"><span data-en>Library information</span><span data-hi>पुस्तकालय जानकारी</span></h2>
+  <div class="info">
+    <section class="icard">
+      <h4>💻 <span data-en>How to access e-resources</span><span data-hi>ई-संसाधन कैसे प्राप्त करें</span></h4>
+      <ul>
+        <li><span data-en><b>On campus:</b> open any subscribed database directly from the University network.</span><span data-hi><b>परिसर में:</b> विश्वविद्यालय नेटवर्क से कोई भी डेटाबेस सीधे खोलें।</span></li>
+        <li><span data-en><b>From home (24×7):</b> CSJMU e-Library on Refread — <a href="https://csjmu.refread.com/#/home" target="_blank" rel="noopener">csjmu.refread.com</a>, with the <b>CSJMU eLibrary app</b> on Google Play / App Store. Login help: library@csjmu.ac.in.</span><span data-hi><b>घर से (24×7):</b> Refread पर CSJMU ई-लाइब्रेरी — <a href="https://csjmu.refread.com/#/home" target="_blank" rel="noopener">csjmu.refread.com</a>, और <b>CSJMU eLibrary ऐप</b> (Google Play / App Store)। लॉगिन सहायता: library@csjmu.ac.in।</span></li>
+        <li><span data-en><b>Subscribed:</b> <a href="https://onos.gov.in/" target="_blank" rel="noopener">ONOS</a> (One Nation One Subscription) · <a href="https://jgateplus-csjmu.refread.com/search" target="_blank" rel="noopener">J-Gate</a> · <a href="https://heinonline-csjmu.refread.com/HOL/Welcome" target="_blank" rel="noopener">HeinOnline</a> · <a href="https://scc-csjmu.refread.com/" target="_blank" rel="noopener">SCC Online</a> · <a href="https://epw-csjmu.refread.com/" target="_blank" rel="noopener">EPW</a> · Taylor &amp; Francis e-books</span><span data-hi><b>सदस्यता प्राप्त:</b> <a href="https://onos.gov.in/" target="_blank" rel="noopener">ONOS</a> · <a href="https://jgateplus-csjmu.refread.com/search" target="_blank" rel="noopener">J-Gate</a> · <a href="https://heinonline-csjmu.refread.com/HOL/Welcome" target="_blank" rel="noopener">HeinOnline</a> · <a href="https://scc-csjmu.refread.com/" target="_blank" rel="noopener">SCC Online</a> · <a href="https://epw-csjmu.refread.com/" target="_blank" rel="noopener">EPW</a> · Taylor &amp; Francis ई-बुक्स</span></li>
+        <li><span data-en><b>Free:</b> <a href="https://ndl.iitkgp.ac.in" target="_blank" rel="noopener">National Digital Library</a> · <a href="https://heecontent.upsdc.gov.in/" target="_blank" rel="noopener">UP Higher Education Digital Library</a> · <a href="http://ietd.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a> (e-theses)</span><span data-hi><b>निःशुल्क:</b> <a href="https://ndl.iitkgp.ac.in" target="_blank" rel="noopener">राष्ट्रीय डिजिटल लाइब्रेरी</a> · <a href="https://heecontent.upsdc.gov.in/" target="_blank" rel="noopener">यूपी उच्च शिक्षा डिजिटल लाइब्रेरी</a> · <a href="http://ietd.inflibnet.ac.in/" target="_blank" rel="noopener">शोधगंगा</a></span></li>
+      </ul>
+      <a class="more" href="https://csjmu.ac.in/centrallibrary/e-resources/" target="_blank" rel="noopener"><span data-en>Full list on the library website →</span><span data-hi>पूरी सूची पुस्तकालय वेबसाइट पर →</span></a>
+    </section>
+
+    <section class="icard">
+      <h4>🪪 <span data-en>Membership</span><span data-hi>सदस्यता</span></h4>
+      <ul>
+        <li><span data-en>All students, faculty, officers, research scholars and employees of the University can become members.</span><span data-hi>विश्वविद्यालय के सभी छात्र, शिक्षक, अधिकारी, शोधार्थी और कर्मचारी सदस्य बन सकते हैं।</span></li>
+        <li><span data-en><b>Students:</b> membership form recommended by the HOD/Director, forwarded by the department. <b>Staff:</b> form attested by the Assistant Registrar.</span><span data-hi><b>छात्र:</b> विभागाध्यक्ष/निदेशक द्वारा संस्तुत फॉर्म, विभाग से अग्रेषित। <b>कर्मचारी:</b> सहायक कुलसचिव द्वारा सत्यापित फॉर्म।</span></li>
+        <li><span data-en>Forms: <a href="https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Students_Identity-Card_Form.docx">Student form</a> · <a href="https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Faculty_Identity-Card_Form.docx">Faculty / staff form</a> · <a href="http://172.22.124.11/webopac/MemberRequest.aspx">Online request (campus network)</a></span><span data-hi>फॉर्म: <a href="https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Students_Identity-Card_Form.docx">छात्र फॉर्म</a> · <a href="https://csjmu.ac.in/centrallibrary/wp-content/uploads/2023/03/Faculty_Identity-Card_Form.docx">शिक्षक / कर्मचारी फॉर्म</a> · <a href="http://172.22.124.11/webopac/MemberRequest.aspx">ऑनलाइन अनुरोध (परिसर नेटवर्क)</a></span></li>
+        <li><span data-en>Membership Section: main entrance gate of the main building. Scholars of other institutions may consult with a recommendation letter.</span><span data-hi>सदस्यता अनुभाग: मुख्य भवन का मुख्य द्वार। अन्य संस्थानों के शोधार्थी संस्तुति पत्र के साथ अध्ययन कर सकते हैं।</span></li>
+      </ul>
+      <a class="more" href="/?q=membership"><span data-en>Ask the assistant about membership →</span><span data-hi>सदस्यता के बारे में सहायक से पूछें →</span></a>
+    </section>
+
+    <section class="icard">
+      <h4>📖 <span data-en>Borrowing &amp; fines</span><span data-hi>पुस्तक लेना व जुर्माना</span></h4>
+      <ul>
+        <li><span data-en><b>Students:</b> 4 books · 30 days &nbsp;·&nbsp; <b>Faculty:</b> 6 books · 90 days &nbsp;·&nbsp; <b>Officers:</b> 4 books · 30 days</span><span data-hi><b>छात्र:</b> 4 पुस्तकें · 30 दिन &nbsp;·&nbsp; <b>शिक्षक:</b> 6 पुस्तकें · 90 दिन &nbsp;·&nbsp; <b>अधिकारी:</b> 4 पुस्तकें · 30 दिन</span></li>
+        <li><span data-en><b>Overdue:</b> students ₹1/day (first 30 days), ₹2/day (next 30), ₹5/day after 60 days; faculty &amp; staff ₹1/day.</span><span data-hi><b>विलंब शुल्क:</b> छात्र ₹1/दिन (पहले 30 दिन), ₹2/दिन (अगले 30), 60 दिन बाद ₹5/दिन; शिक्षक व कर्मचारी ₹1/दिन।</span></li>
+        <li><span data-en>Re-issue at the Circulation counter before the due date. Check your own books, dues and visits in <a href="/me">My Library</a>.</span><span data-hi>देय तिथि से पहले परिचालन काउंटर पर पुनः निर्गत कराएँ। अपनी पुस्तकें, बकाया और आगमन <a href="/me">मेरा पुस्तकालय</a> में देखें।</span></li>
+      </ul>
+      <a class="more" href="/?q=fines"><span data-en>Full rules →</span><span data-hi>पूरे नियम →</span></a>
+    </section>
+
+    <section class="icard">
+      <h4>🕙 <span data-en>Timings &amp; contact</span><span data-hi>समय व संपर्क</span></h4>
+      <ul>
+        <li><span data-en><b>Library:</b> 10:00 AM – 12:00 midnight, Mon–Sat; 2nd Saturday, Sundays &amp; holidays till 5:00 PM.</span><span data-hi><b>पुस्तकालय:</b> सोम–शनि प्रातः 10 – रात 12 बजे; दूसरे शनिवार, रविवार व अवकाश पर शाम 5 बजे तक।</span></li>
+        <li><span data-en><b>Circulation (issue/return):</b> 10:00 AM – 5:00 PM.</span><span data-hi><b>परिचालन (इश्यू/रिटर्न):</b> प्रातः 10 – शाम 5 बजे।</span></li>
+        <li><span data-en><b>Email:</b> <a href="mailto:library@csjmu.ac.in">library@csjmu.ac.in</a> · <b>Website:</b> <a href="https://csjmu.ac.in/centrallibrary" target="_blank" rel="noopener">csjmu.ac.in/centrallibrary</a></span><span data-hi><b>ईमेल:</b> <a href="mailto:library@csjmu.ac.in">library@csjmu.ac.in</a> · <b>वेबसाइट:</b> <a href="https://csjmu.ac.in/centrallibrary" target="_blank" rel="noopener">csjmu.ac.in/centrallibrary</a></span></li>
+        <li><span data-en>Central Library building, CSJM University campus, Kalyanpur, Kanpur. <span id="s-foot2"></span></span><span data-hi>केंद्रीय पुस्तकालय भवन, सीएसजेएम विश्वविद्यालय परिसर, कल्याणपुर, कानपुर। <span id="s-foot3"></span></span></li>
+      </ul>
+      <a class="more" href="/accessibility"><span data-en>Accessibility services (PwD lab, read-aloud, voice) →</span><span data-hi>सुगम्यता सेवाएँ (दिव्यांग प्रयोगशाला, पढ़कर सुनाना, आवाज़) →</span></a>
+    </section>
+  </div>
+<footer><span data-en>GSV Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur · Library information is taken from the library website; counts come live from the library system (SOUL).</span><span data-hi>जीएसवी केंद्रीय पुस्तकालय, छत्रपति शाहू जी महाराज विश्वविद्यालय, कानपुर · जानकारी पुस्तकालय वेबसाइट से; आँकड़े लाइव पुस्तकालय प्रणाली (SOUL) से।</span> <a href="https://github.com/REPLACE_WITH_YOUR_ACCOUNT/soul-ai-library-assistant" target="_blank" rel="noopener">· SOUL AI · AGPL-3.0 · Source code</a></footer>
+
+<script>
+(function () {
+  const lang = () => ((localStorage.getItem("lib_lang") || "en").startsWith("hi") ? "hi" : "en");
+  function setLang(l) { try { localStorage.setItem("lib_lang", l); } catch (e) {} document.documentElement.lang = l; document.getElementById("l-en").classList.toggle("on", l === "en"); document.getElementById("l-hi").classList.toggle("on", l === "hi"); render(); }
+  document.getElementById("l-en").onclick = () => setLang("en"); document.getElementById("l-hi").onclick = () => setLang("hi");
+  const n = (x) => (x == null ? "—" : Number(x).toLocaleString(lang() === "hi" ? "hi-IN" : "en-IN"));
+  let st = null;
+  function render() {
+    if (!st) return;
+    const hi = lang() === "hi", s = st.soul, w = st.nitya;
+    const dS = document.getElementById("d-soul"), tS = document.getElementById("s-soul");
+    dS.className = "dot " + (s.connected ? "ok" : "bad");
+    tS.textContent = s.connected
+      ? (hi ? `लाइव पुस्तकालय प्रणाली जुड़ी है · ${n(s.titles)} शीर्षक · ${n(s.copies_available)} प्रतियाँ` : `Live library system connected · ${n(s.titles)} titles · ${n(s.copies_available)} copies`)
+      : (hi ? "पुस्तकालय प्रणाली अभी उपलब्ध नहीं — ऑफ़लाइन कैटलॉग से उत्तर" : "Library system not reachable — answering from the offline catalogue");
+    const dN = document.getElementById("d-news"), tN = document.getElementById("s-news"), aN = document.getElementById("a-news"), aP = document.getElementById("a-pdf");
+    aN.href = w.url; const d = new Date(w.today).toLocaleDateString(hi ? "hi-IN" : "en-IN", { day: "numeric", month: "short", year: "numeric" });
+    if (!w.reachable) { dN.className = "dot bad"; tN.textContent = hi ? "नित्य सूचना सेवा अभी उपलब्ध नहीं" : "Nitya Soochna service not reachable right now"; }
+    else if (w.ready) { dN.className = "dot ok"; tN.textContent = (hi ? `आज की रिपोर्ट तैयार · ${d}` : `Today's report ready · ${d}`) + (w.clippings ? (hi ? ` · ${n(w.clippings)} क्लिपिंग` : ` · ${n(w.clippings)} clippings`) : ""); }
+    else if (w.running) { dN.className = "dot amber"; tN.textContent = hi ? `आज के समाचार एकत्र किए जा रहे हैं… · ${d}` : `Collecting today's papers… · ${d}`; }
+    else { dN.className = "dot amber"; tN.textContent = (hi ? `आज की रिपोर्ट अभी नहीं · ${d}` : `Today's report not yet made · ${d}`) + (w.last_report ? (hi ? ` · पिछली: ${w.last_report}` : ` · last: ${w.last_report}`) : "") + (w.schedule_time ? (hi ? ` · निर्धारित समय ${w.schedule_time}` : ` · scheduled ${w.schedule_time}`) : ""); }
+    aP.hidden = !w.pdf; if (w.pdf) aP.href = w.pdf;
+    const f = s.inside_now == null ? "" : (hi ? `अभी पुस्तकालय में ${n(s.inside_now)} सदस्य · आज कुल आगमन ${n(s.footfall_today)}।` : `${n(s.inside_now)} members in the library now · footfall today ${n(s.footfall_today)}.`);
+    document.getElementById("s-foot2").textContent = f; document.getElementById("s-foot3").textContent = f;
+  }
+  async function load() { try { st = await (await fetch("/api/portal/status")).json(); render(); } catch (e) {} }
+  setLang(lang()); load(); setInterval(load, 60000);
+})();
+</script>
+</body>
+</html>

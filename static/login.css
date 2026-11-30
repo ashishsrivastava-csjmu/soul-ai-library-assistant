@@ -1,0 +1,31 @@
+/*
+ SOUL AI - Smart Library Assistant: AI assistant and live OPAC for libraries running SOUL
+ Copyright (C) 2025-2026 Ashish Kumar Srivastava, Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur
+ SPDX-License-Identifier: AGPL-3.0-or-later
+
+ This program is free software: you can redistribute it and/or modify it under the terms of the
+ GNU Affero General Public License as published by the Free Software Foundation, either version 3
+ of the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY;
+ see the LICENSE file for details.
+*/
+/* shared member-login widget */
+.ll{display:flex;flex-direction:column;gap:10px;font-size:14.5px}
+.ll h3{color:var(--navy);font-size:19px;margin:0}
+.ll-sub{color:var(--muted);font-size:13.5px;line-height:1.5;margin:0}
+.ll label{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.ll input{display:block;width:100%;margin-top:4px;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:16px}
+.ll input:focus{outline:none;border-color:var(--navy)}
+.ll input.ll-code{letter-spacing:8px;font-size:24px;text-align:center;font-family:Consolas,monospace}
+.ll-btn{width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:15px;cursor:pointer;color:var(--ink)}
+.ll-btn.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.ll-opt{width:100%;text-align:left;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfe;cursor:pointer;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.ll-opt:hover{border-color:var(--gold2);background:#fff9e6}
+.ll-opt small{color:var(--muted)}
+.ll-link{background:none;border:0;color:var(--blue);cursor:pointer;font-size:13.5px;padding:4px 0;text-align:left}
+.ll-row{display:flex;justify-content:space-between}
+.ll-err{color:var(--red);font-size:13px;background:#fdecef;border:1px solid #f3b8c3;border-radius:8px;padding:8px 10px;line-height:1.4}
+.ll-help{font-size:12px;color:var(--muted);line-height:1.45;margin:0}
+.ll-busy{font-size:13px;color:var(--muted)}
+.ll-staff{border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+.ll-staff summary{cursor:pointer;color:var(--muted);font-size:13px}
+.ll-ok{color:var(--green);font-size:13px;background:#e8f7ee;border:1px solid #b5e3c7;border-radius:8px;padding:8px 10px}

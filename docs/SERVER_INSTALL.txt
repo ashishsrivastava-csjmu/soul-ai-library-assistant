@@ -1,0 +1,40 @@
+SOUL AI - Smart Library Assistant (CSJMU)  -  server installation
+=================================================================
+
+Needs: Windows Server 2016+ / Windows 10+, internet during install, the SOUL 3.0 SQL Server reachable
+(same server or by name/IP), a read-only SQL login for the assistant (see README.md, "SQL login").
+
+INSTALL
+1. Extract this zip into a permanent folder, e.g.  C:\SOUL_AI_Assistant   (not Downloads / Desktop).
+2. Right-click  Install.bat  ->  Run as administrator.  It installs Python and the SQL ODBC driver if
+   missing, creates the environment, then asks:
+     - folder of an OLD installation to import from (copies .env, staff accounts, certificate, logs)
+       -> copy the folder  csjmu_library_assistant  from the old PC (F:\AI-OPAC-NITYA_SOOCHANA\...) to the
+          server first, e.g. to  C:\old_assistant, and give that path.  Then .env and accounts are reused.
+     - otherwise: SQL server address / database / login / password, library mailbox + Google App Password
+       (for login codes), one-time setup password for /admin, Nitya Soochna address.
+     - server address(es) for the HTTPS certificate (voice input on other PCs needs https).
+3. It opens the firewall (8000 http, 8443 https), registers the hidden background service
+   "CSJMU Library AI Assistant" (starts with Windows, no window, restarts itself) and opens the portal.
+
+USE
+   Portal (both apps)   https://<server>:8443/portal      Assistant  https://<server>:8443/
+   My Library           https://<server>:8443/me          Admin      http://<server>:8000/admin
+   First time on /admin: enter the setup password and create the first admin account; after that staff
+   log in with e-mail codes.
+   Certificate warning on other PCs: double-click certs\server.crt -> Install Certificate -> Local Machine ->
+   Trusted Root Certification Authorities (once per PC), or just click "Advanced -> Proceed".
+
+DAILY
+   Status.bat   - service, ports, SOUL connection, e-mail, last log lines
+   Start.bat / Stop.bat
+   Uninstall.bat - removes the service only; files, .env and accounts stay.
+   Settings: .env in this folder (Notepad), then Stop.bat + Start.bat.
+   Knowledge: knowledge\library.yaml ; reload from /admin.
+
+UPDATES
+   Extract the new package over this folder (replace files; .env, certs, data\staff.json and logs are never
+   in the package), then Stop.bat + Start.bat.
+
+PORTS
+   If 8000/8443 are used by another program the installer asks for other ports; they are kept in ports.txt.

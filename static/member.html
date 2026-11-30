@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Library · Central Library CSJMU</title>
+<link rel="icon" href="/static/favicon.ico">
+<link rel="stylesheet" href="/static/member.css">
+<link rel="stylesheet" href="/static/login.css">
+<link rel="stylesheet" href="/static/a11y.css">
+</head>
+<body>
+<header class="top" role="banner">
+  <img src="/static/logo-left.png" alt="Chhatrapati Shahu Ji Maharaj University emblem" class="logo">
+  <div class="brand">
+    <div class="uni">Chhatrapati Shahu Ji Maharaj University, Kanpur</div>
+    <h1 class="title">Central Library <span id="pageTitle">My Library · मेरा पुस्तकालय</span></h1>
+  </div>
+  <nav class="tools" aria-label="Page actions"><span id="a11ySlot"></span>
+    <a href="/" class="btn ghost">💬 Ask the assistant</a>
+    <button id="printBtn" class="btn ghost" hidden>🖨 Print</button>
+    <button id="logoutBtn" class="btn gold" hidden>Logout</button>
+  </nav>
+</header>
+
+<main class="wrap" id="main">
+
+  <!-- login (shown when not signed in) -->
+  <section id="loginView" class="login" hidden>
+    <div class="card" id="loginBox"></div>
+  </section>
+
+  <!-- staff member search -->
+  <section id="searchView" class="panel" hidden>
+    <div class="panel-h"><h3>Member lookup <small>सदस्य खोज</small></h3><span class="muted">Member ID (exact) or name (partial)</span></div>
+    <form id="searchForm" class="searchbar">
+      <input id="searchQ" placeholder="e.g. USLACA060003 or Shishir" minlength="2" required>
+      <button class="btn gold">Search</button>
+    </form>
+    <div id="searchOut"></div>
+  </section>
+
+  <div id="msg" class="notice" hidden></div>
+  <div id="loading" class="loading" hidden><span></span> Loading live data from SOUL…</div>
+
+  <!-- dashboard -->
+  <section id="dash" hidden>
+    <div class="grid-top">
+      <article class="profile card-s" id="profile"></article>
+      <div class="right">
+        <section id="welcome" class="welcome" aria-label="Welcome message" hidden></section>
+        <div id="alerts" class="alerts"></div>
+        <div id="kpis" class="kpis"></div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <section class="panel">
+        <div class="panel-h"><h3>Books with me <small>मेरे पास की पुस्तकें</small></h3><span id="loanNote" class="muted"></span></div>
+        <div id="current"></div>
+      </section>
+      <section class="panel">
+        <div class="panel-h"><h3>Fines &amp; dues <small>जुर्माना व देय</small></h3></div>
+        <div id="money"></div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section class="panel">
+        <div class="panel-h"><h3>Books borrowed per year <small>वर्षवार</small></h3></div>
+        <div id="years" class="bars"></div>
+      </section>
+      <section class="panel">
+        <div class="panel-h"><h3>What I read most <small>प्रमुख विषय</small></h3></div>
+        <div id="subjects" class="hbars"></div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="tabs" role="tablist" aria-label="Account history">
+        <button class="tab on" data-tab="history">Borrowing history <small id="nHist"></small></button>
+        <button class="tab" data-tab="visits">Library visits <small id="nVis"></small></button>
+      </div>
+      <div id="tab-history" class="tabpane">
+        <div class="filters">
+          <label for="hQ" class="sr-only">Search history</label><input id="hQ" placeholder="Search title or accession no.">
+          <label for="hYear" class="sr-only">Year</label><select id="hYear"><option value="">All years</option></select>
+          <label class="chk"><input type="checkbox" id="hFined"> Only with fine</label>
+          <button id="hCsv" class="btn sm">⬇ CSV</button>
+        </div>
+        <div class="tbl"><table id="hTable"></table></div>
+      </div>
+      <div id="tab-visits" class="tabpane" hidden>
+        <div class="filters">
+          <label>From <input type="date" id="vFrom"></label>
+          <label>To <input type="date" id="vTo"></label>
+          <button id="vClear" class="btn sm">Clear</button>
+          <span id="vSum" class="muted"></span>
+          <button id="vCsv" class="btn sm">⬇ CSV</button>
+        </div>
+        <div class="tbl"><table id="vTable"></table></div>
+      </div>
+    </section>
+
+    <p class="foot muted" id="foot"></p>
+  </section>
+</main>
+<script src="/static/a11y.js"></script>
+<script src="/static/talk.js"></script>
+<script src="/static/login.js"></script>
+<script src="/static/member.js"></script>
+<script>A11y.skipLink("main");A11y.toolbar(document.getElementById("a11ySlot"));</script>
+</body>
+</html>

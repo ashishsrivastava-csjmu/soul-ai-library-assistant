@@ -1,0 +1,596 @@
+# Subject map for "how many books on <subject>", "most issued books in <subject>", "issues of <school>" ...
+#
+# A book belongs to a subject if ANY of these matches (each book is counted once):
+#   1. class number (Location.k852, or MARC 082) falls in one of the `classes`
+#   2. a subject heading (MARC 600/610/611/630/650/651/690) contains one of the `keywords`
+#   3. a keyword field (MARC 653) contains one of the `keywords`
+#   4. the title or subtitle (MARC 245 a/b, 246) contains one of the `keywords`
+#
+# classes:  "020-029"     = every class number whose first three digits are 020 ... 029
+#           "658.8"       = 658.8 and everything under it (658.81, 658.834 ...)
+#           "615.1-615.9" = everything from 615.1 up to and including 615.9...
+#           Dewey Decimal Classification (DDC 22/23) is assumed.
+# keywords: phrases; words of 4 letters or less (law, java, crop) match as whole words only.
+# aliases:  other names people type (department / programme names, Hindi, short forms).
+#
+# Three layers, searched in this order:
+#   subjects : every CSJMU department and programme (from csjmu.ac.in > Academics > Schools of Study
+#              and the 2026-27 admission brochures)
+#   schools  : a School = all its departments combined (include:), each book counted once
+#   ddc      : all 100 DDC divisions, used when the name matches no department ("astronomy", "architecture")
+#
+# Library staff may edit this file. Restart the server (or POST /api/admin/reload) after saving.
+
+subjects:
+  library science:
+    aliases: [library and information science, library & information science, lis, b.lib, m.lib, blis, mlis, blisc, mlisc, librarianship, department of library science, पुस्तकालय विज्ञान, pustakalaya vigyan]
+    classes: [020-029]
+    # subject headings that BEGIN with one of these (LCSH style: "Library science", "Cataloging--India", "Libraries--Automation")
+    keywords: [library science, library and information science, libraries, library, librarians, librarianship, cataloging, cataloguing, catalogs, catalogues, subject headings, classification--books, "classification, dewey", "classification, colon", information science, information retrieval, information storage and retrieval, information services, documentation, bibliometrics, scientometrics, reference services, information literacy, indexing, abstracting, digital libraries, knowledge organization, archives]
+    # phrases accepted anywhere in a TITLE or 653 keyword (must be specific to the subject)
+    title_words: [library science, library and information science, library & information science, librarianship, library management, library administration, library automation, library services, library classification, library cataloguing, library cataloging, library networks, library and society, digital librar, academic librar, public librar, special librar, university librar, college librar, school librar, cataloguing, cataloging, colon classification, dewey decimal, bibliometric, scientometric, informetric, webometric, reference service, information literacy, indexing and abstracting, knowledge organization, five laws, पुस्तकालय विज्ञान, पुस्तकालय]
+
+  computer science:
+    aliases: [computer, computers, computing, cs, bca, mca, कंप्यूटर, कम्प्यूटर, computer applications, computer application, department of computer science, computer science and engineering, cse]
+    classes: [004-006]
+    keywords: [computer, programming, software, algorithm, data structure, database, operating system, artificial intelligence, machine learning, deep learning, computer network, information technology, cloud computing, java, python, c++, internet of things, cyber security, compiler, data mining, web technolog]
+
+  mathematics:
+    aliases: [maths, math, गणित, ganit, department of mathematics, vedic mathematics, vedic maths]
+    classes: [510-519, '510.954']
+    keywords: [mathematic, algebra, calculus, geometry, trigonometry, differential equation, number theory, topology, real analysis, numerical method, vedic mathematics]
+
+  statistics:
+    aliases: [सांख्यिकी]
+    classes: [310-319, '519.5']
+    keywords: [statistic, probability, sampling, biostatistic, econometric]
+
+  physics:
+    aliases: [भौतिकी, bhautiki, department of physics]
+    classes: [530-539]
+    keywords: [physics, mechanics, thermodynamic, optics, electromagnet, quantum, nuclear physics, solid state, electrodynamic, relativity]
+
+  chemistry:
+    aliases: [रसायन, rasayan, रसायन विज्ञान, department of chemistry]
+    classes: [540-549]
+    keywords: [chemistry, chemical, organic chemistry, inorganic chemistry, physical chemistry, spectroscop, polymer]
+
+  biochemistry:
+    aliases: [जैव रसायन]
+    classes: ['572']
+    keywords: [biochemi, enzym, metabolism, protein, nucleic acid]
+
+  biotechnology:
+    aliases: [biotech, जैव प्रौद्योगिकी, department of life sciences and biotechnology, integrated biotechnology]
+    classes: ['660.6', '572.8']
+    keywords: [biotechnolog, genetic engineering, recombinant dna, bioprocess, tissue culture]
+
+  microbiology:
+    aliases: [सूक्ष्मजीव विज्ञान, medical microbiology]
+    classes: ['579', '616.9041', '616.01']
+    keywords: [microbiolog, bacteri, virolog, mycolog, immunolog, microorganism, medical microbiology]
+
+  botany:
+    aliases: [plant science, वनस्पति विज्ञान]
+    classes: [580-589]
+    keywords: [botany, plant physiology, plant anatomy, taxonomy of angiosperm, plant pathology]
+
+  zoology:
+    aliases: [प्राणी विज्ञान]
+    classes: [590-599]
+    keywords: [zoology, animal physiology, entomolog, invertebrate, vertebrate]
+
+  life sciences:
+    aliases: [biology, जीव विज्ञान, biological sciences, life science, bsc life sciences]
+    classes: [570-599]
+    keywords: [biology, life science, cell biology, genetics, ecology, evolution, molecular biology]
+
+  environmental science:
+    aliases: [environment, पर्यावरण, department of environmental science, environmental science and technology, environmental science & technology, environmental sciences, evs, sustainability]
+    classes: ['363.7', '577', '304.2', '628']
+    keywords: [environmental, ecology, pollution, climate change, biodiversity, sustainable development, environmental science, environmental technology, environmental management, waste management, sustainability]
+
+  pharmacy:
+    aliases: [pharmaceutical science, b.pharm, m.pharm, फार्मेसी, department of pharmacy, pharmaceutical sciences, pharmacognosy, pharmaceutical chemistry, pharmacology]
+    classes: ['615', 615.1-615.9, '615.19', '615.321']
+    keywords: [pharmac, pharmacolog, pharmaceutic, drug, pharmacognos, medicinal chemistry, dosage form, pharmaceutical analysis, pharmaceutical chemistry, pharmaceutics]
+
+  medicine:
+    aliases: [medical, health science, चिकित्सा]
+    classes: [610-619]
+    keywords: [medicine, medical, anatomy, physiology, pathology, surgery, clinical]
+
+  nursing:
+    aliases: [नर्सिंग]
+    classes: ['610.73']
+    keywords: [nursing]
+
+  law:
+    aliases: [legal studies, llb, ll.b, llm, विधि, कानून, kanoon, b.a. llb, ba llb, bba llb]
+    classes: [340-349]
+    keywords: [law, legal, jurisprudence, constitution, penal code, criminal procedure, civil procedure, contract act, evidence act, intellectual property, constitutional law, criminal law, cyber law, human rights law, international law, indian penal code, bharatiya nyaya sanhita]
+
+  economics:
+    aliases: [अर्थशास्त्र, arthshastra, department of economics]
+    classes: [330-339]
+    keywords: [economic, microeconomic, macroeconomic, monetary, public finance, development economics]
+
+  commerce:
+    aliases: [b.com, m.com, वाणिज्य, b.com hons]
+    classes: [380-382, 650-659]
+    keywords: [commerce, business, trade, accounting, accountancy, auditing, taxation, banking, e-commerce]
+
+  management:
+    aliases: [business administration, bba, mba, प्रबंधन, sbm, business management, business studies]
+    classes: ['658', 650-659]
+    keywords: [management, marketing, human resource, organizational behaviour, organisational behaviour, strategic, entrepreneurship, financial management, operations management, leadership]
+
+  marketing:
+    aliases: [विपणन]
+    classes: ['658.8']
+    keywords: [marketing, consumer behaviour, advertising, sales management, brand]
+
+  accounting:
+    aliases: [accountancy, लेखांकन]
+    classes: ['657']
+    keywords: [accounting, accountancy, auditing, cost accounting, bookkeeping]
+
+  education:
+    aliases: [b.ed, m.ed, शिक्षा, shiksha, teacher education, department of education, itep, educational foundations, educational research]
+    classes: [370-379, '370.1', '370.72']
+    keywords: [education, teaching, pedagog, curriculum, educational psychology, teacher, educational research, educational technology, teacher education, educational foundation, philosophy of education, sociology of education]
+
+  physical education:
+    aliases: [sports, b.p.ed, m.p.ed, शारीरिक शिक्षा, department of physical education, sports science]
+    classes: [796-799, '613.7']
+    keywords: [physical education, sport, athletic, yoga, fitness, callisthenic, calisthenic, games]
+
+  psychology:
+    aliases: [मनोविज्ञान, manovigyan, department of psychology]
+    classes: [150-159]
+    keywords: [psycholog, cognition, personality, behaviour, behavior]
+
+  sociology:
+    aliases: [समाजशास्त्र, b.a. sociology, m.a. sociology]
+    classes: [301-307]
+    keywords: [sociolog, social structure, social change, social stratification]
+
+  social work:
+    aliases: [msw, bsw, समाज कार्य, department of social work]
+    classes: [361-362]
+    keywords: [social work, social welfare, community development]
+
+  political science:
+    aliases: [politics, राजनीति विज्ञान, b.a. political science]
+    classes: [320-329]
+    keywords: [political, politics, government, democracy, international relations]
+
+  public administration:
+    aliases: [लोक प्रशासन]
+    classes: [350-354]
+    keywords: [public administration, administrative, governance]
+
+  history:
+    aliases: [इतिहास, itihas, b.a. history, indian history]
+    classes: [930-999]
+    keywords: [history, historical, ancient india, medieval india, modern india, archaeolog]
+
+  geography:
+    aliases: [भूगोल, bhugol, department of geography, gis, remote sensing, gis and remote sensing]
+    classes: [910-919, '526', '551.4', '910.285']
+    keywords: [geography, geomorpholog, climatolog, cartograph, remote sensing, gis, geographic information system, physical geography, human geography]
+
+  english literature:
+    aliases: [english, अंग्रेज़ी, department of english, english and modern european and other foreign languages, english language]
+    classes: [820-829, 420-429]
+    keywords: [english literature, english poetry, english drama, english novel, shakespeare, english language, english grammar]
+
+  hindi:
+    aliases: [hindi literature, हिंदी, हिन्दी, हिंदी साहित्य, हिंदी विभाग, department of hindi, hindi language]
+    classes: ['891.43', '491.43']
+    keywords: [hindi, हिंदी, हिन्दी, hindi sahitya, हिंदी साहित्य, हिन्दी साहित्य]
+
+  journalism:
+    aliases: [mass communication, media, पत्रकारिता, bjmc, mjmc, department of journalism and mass communication, journalism and mass communication, jmc]
+    classes: [070-079, '302.23']
+    keywords: [journalism, mass communication, mass media, reporting, news writing, broadcasting, public relations]
+
+  philosophy:
+    aliases: [दर्शनशास्त्र, b.a. philosophy]
+    classes: [100-149, 160-199]
+    keywords: [philosoph, ethics, symbolic logic, metaphysic, epistemolog]
+
+  engineering:
+    aliases: [b.tech, m.tech, technology, अभियांत्रिकी, uiet]
+    classes: [620-629]
+    keywords: [engineering]
+
+  electronics:
+    aliases: [electronics engineering, इलेक्ट्रॉनिक्स, electronics and communication, electronics & communication, ece, electronics and communication engineering]
+    classes: ['621.381', '621.382', '621.3815']
+    keywords: [electronics, electronic circuit, electronic devices, digital circuit, microprocessor, vlsi, signal processing, communication engineering, telecommunication, microwave, antenna]
+
+  agriculture:
+    aliases: [कृषि, krishi, saast, agricultural science, agriculture sciences]
+    classes: [630-639]
+    keywords: [agricultur, agronom, horticultur, soil science, crop]
+
+  home science:
+    aliases: [गृह विज्ञान, home sciences, b.sc home science]
+    classes: [640-649]
+    keywords: [home science, nutrition, food science, textile, family resource]
+
+  fine arts:
+    aliases: [arts, art, ललित कला, department of fine arts, applied arts, applied art, sculpture, visual arts, drawing and painting]
+    classes: [700-779, 730-779]
+    keywords: [fine art, painting, sculpture, drawing, applied art, commercial art, graphic design, printmaking]
+
+  music:
+    aliases: [संगीत, department of music, vocal music, instrumental music, swami haridas sangeet]
+    classes: [780-789]
+    keywords: [music, raga, sangeet, vocal, tabla, sitar, hindustani music, classical music]
+
+  information technology:
+    aliases: [it, department of information technology, b.tech it]
+    classes: [004-006]
+    keywords: [information technology, web development, computer network, cyber security, data communication]
+
+  artificial intelligence:
+    aliases: [ai, data science, ai and data science, mathematics with artificial intelligence & data science, machine learning]
+    classes: ['006.3', '005.7', '006.31']
+    keywords: [artificial intelligence, machine learning, deep learning, data science, neural network, big data, data analytics]
+
+  quantum technology:
+    aliases: [quantum computing, m.sc quantum technology]
+    classes: ['530.12', '004.1', '006.3843']
+    keywords: [quantum computing, quantum technolog, quantum information, quantum mechanics]
+
+  industrial chemistry:
+    aliases: [m.sc industrial chemistry, chemical technology]
+    classes: [660-661, '668']
+    keywords: [industrial chemistry, chemical technology, chemical process, unit operation]
+
+  fragrance and flavour chemistry:
+    aliases: [fragrance & flavour chemistry, perfumery, flavour chemistry]
+    classes: ['668.54', '664.5']
+    keywords: [fragrance, flavour, flavor, perfume, essential oil]
+
+  mechanical engineering:
+    aliases: [mechanical, department of mechanical engineering]
+    classes: ['620.1', '621', '621.8', 670-679]
+    keywords: [mechanical engineering, thermodynamics, fluid mechanics, machine design, strength of materials, manufacturing, heat transfer, automobile]
+
+  chemical engineering:
+    aliases: [che, department of chemical engineering]
+    classes: [660-661]
+    keywords: [chemical engineering, process engineering, mass transfer, chemical reaction engineering, unit operation]
+
+  electrical engineering:
+    aliases: [electrical, electrical and electronics]
+    classes: ['621.3', '621.31']
+    keywords: [electrical engineering, electrical machine, power system, circuit theory, control system]
+
+  civil engineering:
+    aliases: [civil]
+    classes: ['624', '625', 690-699]
+    keywords: [civil engineering, structural engineering, surveying, building construction, concrete, transportation engineering]
+
+  material science and metallurgical engineering:
+    aliases: [material science, materials science, metallurgy, metallurgical engineering, msme]
+    classes: ['620.11', '669']
+    keywords: [material science, materials science, metallurg, alloy, nanomaterial, composite material]
+
+  physiotherapy:
+    aliases: [bpt, mpt, b.p.t, m.p.t, physical therapy]
+    classes: ['615.82', '615.8']
+    keywords: [physiotherap, physical therapy, rehabilitation, kinesiology, electrotherapy, exercise therapy]
+
+  medical laboratory technology:
+    aliases: [mlt, b.sc mlt, m.sc mlt, medical lab technology, pathology lab]
+    classes: ['616.075', '616.0756']
+    keywords: [medical laboratory, clinical laboratory, laboratory technique, haematology, hematology, clinical biochemistry, histopatholog]
+
+  nutrition:
+    aliases: [human nutrition, nutrition science, dietetics, b.sc hn, mns]
+    classes: ['612.3', '613.2', '641.1']
+    keywords: [nutrition, dietetic, diet therapy, food and nutrition]
+
+  hospital administration:
+    aliases: [mha, b.sc ha, hospital management, healthcare management, health management]
+    classes: ['362.11', '362.1068']
+    keywords: [hospital administration, hospital management, health care management, healthcare management]
+
+  radiology and imaging:
+    aliases: [bmrit, medical radiologic and imaging techniques, radiography, medical imaging, radiology]
+    classes: ['616.0757', '616.07572']
+    keywords: [radiolog, radiograph, medical imaging, ultrasound, computed tomography, magnetic resonance]
+
+  optometry:
+    aliases: [bopt, b.optom, ophthalmic]
+    classes: ['617.7']
+    keywords: [optometry, ophthalm, vision science, contact lens]
+
+  public health:
+    aliases: [mph, master of public health, community health, community medicine]
+    classes: ['362.1', '614']
+    keywords: [public health, epidemiolog, community health, preventive medicine, health policy, health education]
+
+  clinical psychology:
+    aliases: [department of clinical psychology, abnormal psychology, guidance and counselling, counselling, counseling, advanced psychology]
+    classes: ['616.89', '157', '158.3', '371.4']
+    keywords: [clinical psychology, abnormal psychology, psychopatholog, psychotherap, counselling, counseling, mental health, psychological testing]
+
+  lifelong learning and extension:
+    aliases: [department of lifelong learning and extension, lifelong learning, adult education, extension education, continuing education]
+    classes: ['374', '630.715']
+    keywords: [lifelong learning, adult education, continuing education, extension education, non-formal education, literacy]
+
+  hindu studies:
+    aliases: [m.a. hindu studies, hinduism, indian culture, vedic studies]
+    classes: ['294.5', '181.4']
+    keywords: [hinduism, hindu, veda, vedic, upanishad, bhagavad, purana, ramayana, mahabharata, dharma]
+
+  deen dayal shodh kendra:
+    aliases: [deen dayal, deendayal upadhyaya, integral humanism, ekatma manav darshan]
+    classes: []
+    keywords: [deendayal, deen dayal, integral humanism, ekatma manav, एकात्म मानव]
+
+  jain studies:
+    aliases: [jain, jain studies department, आचार्य विद्यासागर सुधासागर जैन शोध पीठ, jain shodh peeth, jain philosophy, jainism, prakrit]
+    classes: ['294.4', '181.044', '491.3', '891.3']
+    keywords: [jain, jainism, prakrit, तीर्थंकर, जैन]
+
+  sanskrit:
+    aliases: [department of sanskrit, संस्कृत, sanskrit literature]
+    classes: ['491.2', '891.2']
+    keywords: [sanskrit, संस्कृत]
+
+  french:
+    aliases: [french language, cc in french]
+    classes: [440-449, 840-849]
+    keywords: [french]
+
+  german:
+    aliases: [german language, cc in german]
+    classes: [430-439, 830-839]
+    keywords: [german]
+
+  russian:
+    aliases: [russian language]
+    classes: ['491.7', '891.7']
+    keywords: [russian]
+
+  hotel management:
+    aliases: [hospitality, hospitality management, bhm, bhmct, hotel, catering, culinary arts, food production]
+    classes: ['647.94', '647.95', '641.5', '642']
+    keywords: [hotel, hospitality, front office, housekeeping, food and beverage, catering, culinary, bakery, food production]
+
+  tourism:
+    aliases: [travel and tourism, tourism management]
+    classes: ['338.4791', '910.4', '910.202']
+    keywords: [tourism, travel, tour operat]
+
+  finance:
+    aliases: [financial services, mba financial services, capital market, bba capital market, financial management, banking]
+    classes: ['332', '658.15']
+    keywords: [finance, financial, capital market, stock market, investment, banking, portfolio, derivative, mutual fund]
+
+  human resource management:
+    aliases: [hrm, hr, human resource, personnel management]
+    classes: ['658.3']
+    keywords: [human resource, personnel management, industrial relations, compensation management, labour law]
+
+  business analytics:
+    aliases: [analytics]
+    classes: ['658.4033', '658.05', '519.5']
+    keywords: [business analytics, data analytics, business intelligence, decision science]
+
+  international business:
+    aliases: [global business, export import]
+    classes: ['658.049', '382']
+    keywords: [international business, international trade, export, foreign trade, global business]
+
+  operations management:
+    aliases: [production and operations, production management, supply chain, logistics]
+    classes: ['658.5', '658.7']
+    keywords: [operations management, production management, supply chain, logistics, inventory, quality management]
+
+  agronomy:
+    aliases: [m.sc agronomy, crop production]
+    classes: [630-631, '633']
+    keywords: [agronom, crop production, field crop, weed management, irrigation]
+
+  horticulture:
+    aliases: [fruit science, vegetable science, floriculture, floriculture and landscaping, landscaping]
+    classes: ['634', '635', '712']
+    keywords: [horticultur, fruit, vegetable, floricultur, landscap, orchard, nursery]
+
+  plant pathology:
+    aliases: [phytopathology]
+    classes: ['632.3', '571.92']
+    keywords: [plant pathology, plant disease, phytopatholog, mycolog]
+
+  soil science:
+    aliases: [soil, soil chemistry]
+    classes: ['631.4', '631.8']
+    keywords: [soil science, soil fertility, soil chemistry, fertilizer, fertiliser, soil and water]
+
+  food science and technology:
+    aliases: [food technology, food science, food science & technology, food processing]
+    classes: ['664', '641.3', '663']
+    keywords: [food science, food technolog, food processing, food preservation, food chemistry, dairy technology]
+
+  agri business management:
+    aliases: [mba-abm, abm, agribusiness, agricultural economics, agricultural marketing]
+    classes: ['338.1', '630.68']
+    keywords: [agribusiness, agri business, agricultural economics, agricultural marketing, rural development]
+
+  performing arts:
+    aliases: [creative and performing arts, drama, theatre, theater, dance, natya]
+    classes: [791-792]
+    keywords: [drama, theatre, theater, dance, natya, acting, stagecraft]
+
+  yoga:
+    aliases: [योग, yoga studies, yogic science, yoga therapy]
+    classes: ['613.7046', '181.45', '294.543']
+    keywords: [yoga, pranayam, asana, patanjali, meditation, योग]
+
+  ayurveda:
+    aliases: [आयुर्वेद, ayurvedic medicine, indian system of medicine, ayush]
+    classes: ['615.538', '615.53']
+    keywords: [ayurved, आयुर्वेद, herbal medicine, siddha, unani, charaka, sushruta]
+
+schools:
+  school of basic sciences:
+    aliases: [basic sciences, basic science, sbs]
+    include: [physics, chemistry, mathematics, statistics, geography, environmental science, quantum technology, industrial chemistry, fragrance and flavour chemistry]
+
+  school of arts, humanities and social sciences:
+    aliases: [sahss, arts humanities and social sciences, humanities, social sciences, humanities and social sciences]
+    include: [lifelong learning and extension, social work, economics, clinical psychology, psychology, journalism, library science, deen dayal shodh kendra, philosophy, political science, history, sociology, hindu studies, public health]
+
+  school of creative and performing arts:
+    aliases: [creative arts, fine arts and performing arts]
+    include: [fine arts, music, performing arts]
+
+  school of business management:
+    aliases: [business management and commerce]
+    include: [management, commerce, marketing, accounting, finance, human resource management, business analytics, international business, operations management, hospital administration]
+
+  school of engineering and technology:
+    aliases: [uiet kanpur, university institute of engineering and technology]
+    include: [engineering, computer science, information technology, artificial intelligence, electronics, mechanical engineering, chemical engineering, electrical engineering, civil engineering, material science and metallurgical engineering]
+
+  school of health sciences:
+    aliases: [health sciences, paramedical, allied health sciences]
+    include: [physiotherapy, medical laboratory technology, microbiology, nutrition, hospital administration, radiology and imaging, optometry, public health]
+
+  school of hotel management:
+    aliases: [hotel and tourism]
+    include: [hotel management, tourism]
+
+  school of languages:
+    aliases: [languages, language, foreign languages]
+    include: [english literature, hindi, sanskrit, french, german, russian, jain studies]
+
+  school of life sciences and biotechnology:
+    aliases: [life sciences and biotechnology, slsb]
+    include: [life sciences, biotechnology, biochemistry, microbiology, botany, zoology]
+
+  school of pharmaceutical sciences:
+    aliases: [pharmaceutical sciences school]
+    include: [pharmacy]
+
+  school of teacher education:
+    aliases: [teacher education school]
+    include: [education, physical education, lifelong learning and extension]
+
+  school of advanced agriculture sciences and technology:
+    aliases: [agriculture school]
+    include: [agriculture, agronomy, horticulture, plant pathology, soil science, food science and technology, agri business management, home science]
+
+  atal bihari vajpayee school of legal studies:
+    aliases: [school of legal studies, law school]
+    include: [law]
+
+# DDC 23 second summary (100 divisions). Unassigned divisions (040) are left out.
+ddc:
+  "000": Computer science, knowledge & systems
+  "010": Bibliographies
+  "020": Library & information sciences
+  "030": Encyclopedias & books of facts
+  "050": Magazines, journals & serials
+  "060": Associations, organizations & museums
+  "070": News media, journalism & publishing
+  "080": Quotations
+  "090": Manuscripts & rare books
+  "100": Philosophy & psychology (general)
+  "110": Metaphysics
+  "120": Epistemology
+  "130": Parapsychology & occultism
+  "140": Philosophical schools of thought
+  "150": Psychology
+  "160": Philosophical logic
+  "170": Ethics
+  "180": Ancient, medieval & eastern philosophy
+  "190": Modern western philosophy
+  "200": Religion
+  "210": Philosophy & theory of religion
+  "220": The Bible
+  "230": Christianity
+  "240": Christian practice & observance
+  "250": Christian pastoral practice & religious orders
+  "260": Christian organization, social work & worship
+  "270": History of Christianity
+  "280": Christian denominations
+  "290": Other religions
+  "300": Social sciences, sociology & anthropology
+  "310": Statistics
+  "320": Political science
+  "330": Economics
+  "340": Law
+  "350": Public administration & military science
+  "360": Social problems & social services
+  "370": Education
+  "380": Commerce, communications & transportation
+  "390": Customs, etiquette & folklore
+  "400": Language
+  "410": Linguistics
+  "420": English & Old English languages
+  "430": German & related languages
+  "440": French & related languages
+  "450": Italian, Romanian & related languages
+  "460": Spanish, Portuguese, Galician
+  "470": Latin & Italic languages
+  "480": Classical & modern Greek languages
+  "490": Other languages
+  "500": Science
+  "510": Mathematics
+  "520": Astronomy
+  "530": Physics
+  "540": Chemistry
+  "550": Earth sciences & geology
+  "560": Fossils & prehistoric life
+  "570": Biology
+  "580": Plants (Botany)
+  "590": Animals (Zoology)
+  "600": Technology
+  "610": Medicine & health
+  "620": Engineering
+  "630": Agriculture
+  "640": Home & family management
+  "650": Management & public relations
+  "660": Chemical engineering
+  "670": Manufacturing
+  "680": Manufacture for specific uses
+  "690": Construction of buildings
+  "700": Arts
+  "710": Area planning & landscape architecture
+  "720": Architecture
+  "730": Sculpture, ceramics & metalwork
+  "740": Graphic arts & decorative arts
+  "750": Painting
+  "760": Printmaking & prints
+  "770": Photography, computer art, film, video
+  "780": Music
+  "790": Sports, games & entertainment
+  "800": Literature, rhetoric & criticism
+  "810": American literature in English
+  "820": English & Old English literatures
+  "830": German & related literatures
+  "840": French & related literatures
+  "850": Italian, Romanian & related literatures
+  "860": Spanish, Portuguese, Galician literatures
+  "870": Latin & Italic literatures
+  "880": Classical & modern Greek literatures
+  "890": Other literatures
+  "900": History & geography
+  "910": Geography & travel
+  "920": Biography & genealogy
+  "930": History of ancient world (to ca. 499)
+  "940": History of Europe
+  "950": History of Asia
+  "960": History of Africa
+  "970": History of North America
+  "980": History of South America
+  "990": History of other areas

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin · Central Library CSJMU</title>
+<link rel="icon" href="/static/favicon.ico">
+<link rel="stylesheet" href="/static/member.css">
+<link rel="stylesheet" href="/static/login.css">
+<link rel="stylesheet" href="/static/a11y.css">
+<link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+<header class="top" role="banner">
+  <img src="/static/logo-left.png" alt="Chhatrapati Shahu Ji Maharaj University emblem" class="logo">
+  <div class="brand">
+    <div class="uni">Chhatrapati Shahu Ji Maharaj University, Kanpur</div>
+    <h1 class="title">Central Library <span>Staff &amp; Admin</span></h1>
+  </div>
+  <nav class="tools" aria-label="Page actions"><span id="a11ySlot"></span>
+    <a href="/" class="btn ghost">💬 Assistant</a>
+    <a href="/me" class="btn ghost">📚 Member page</a>
+    <span id="whoami" class="who" hidden></span>
+    <button id="logoutBtn" class="btn gold" hidden>Logout</button>
+  </nav>
+</header>
+
+<main class="wrap" id="main">
+  <section id="loginView" class="login" hidden><div class="card" id="loginBox"></div></section>
+  <div id="msg" class="notice" hidden></div>
+
+  <section id="app" hidden>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="members">🔎 Members</button>
+      <button class="tab" data-tab="dq">🧹 Data quality</button>
+      <button class="tab" data-tab="staff" id="tabStaff" hidden>👥 Staff accounts</button>
+      <button class="tab" data-tab="log" id="tabLog" hidden>📝 Edit log</button>
+    </div>
+
+    <!-- Members -->
+    <section id="tab-members" class="tabpane">
+      <form id="sForm" class="searchbar wrap-sm">
+        <label for="sField" class="sr-only">Search by</label><select id="sField">
+          <option value="any">Anything</option><option value="name">Name</option><option value="email">E-mail</option>
+          <option value="mobile">Mobile</option><option value="id">Member ID / code</option><option value="department">Department / program</option>
+        </select>
+        <label for="sQ" class="sr-only">Search text</label><input id="sQ" placeholder="e.g. Shishir, 9336277237, abc@gmail.com, USLACA060003" minlength="2" required>
+        <label for="sStatus" class="sr-only">Membership status</label><select id="sStatus"><option value="active">Current members</option><option value="all">All</option><option value="expired">Expired</option></select>
+        <button class="btn gold">Search</button>
+      </form>
+      <div id="sOut"></div>
+    </section>
+
+    <!-- Data quality -->
+    <section id="tab-dq" class="tabpane" hidden>
+      <div class="filters">
+        <label>Show <select id="dqWhich">
+          <option value="dob">members with missing / dummy / impossible date of birth</option>
+          <option value="email">members with no e-mail</option>
+          <option value="mobile">members with no mobile</option></select></label>
+        <button id="dqGo" class="btn gold">Load</button>
+        <span id="dqCount" class="muted"></span>
+        <button id="dqCsv" class="btn sm" hidden>⬇ CSV</button>
+      </div>
+      <p class="muted">Fix a record by clicking <b>Edit</b>. Members with a dummy or missing DOB can still log in with the e-mail code.</p>
+      <div id="dqOut"></div>
+    </section>
+
+    <!-- Staff accounts -->
+    <section id="tab-staff" class="tabpane" hidden>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-h"><h3>Add staff account</h3></div>
+          <form id="stForm" class="form">
+            <label>Name<input id="stName" required></label>
+            <label>E-mail (login code is sent here)<input id="stEmail" type="email" required></label>
+            <label>Mobile (optional, may also be used to log in)<input id="stMobile" inputmode="numeric"></label>
+            <label>Role<select id="stRole"></select></label>
+            <label>Library member code (optional)<input id="stMem" placeholder="so their own account shows in the assistant"></label>
+            <div id="stErr" class="err" hidden></div>
+            <button class="btn gold">Create account</button>
+          </form>
+          <p class="muted rolehelp"><b>Admin:</b> everything, incl. staff accounts and editing member contact details.<br>
+             <b>Reports:</b> all statistics and reports, member lookup (read-only).<br>
+             <b>Circulation:</b> member lookup, overdue, no-dues and data-quality lists (read-only).</p>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><h3>Staff accounts</h3><span class="muted">Disable an account when someone leaves.</span></div>
+          <div id="stOut"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Edit log -->
+    <section id="tab-log" class="tabpane" hidden>
+      <div class="panel"><div class="panel-h"><h3>Member edits (latest first)</h3><span class="muted">logs/member_edits.log</span></div><pre id="logOut" class="log"></pre></div>
+    </section>
+  </section>
+
+  <!-- member drawer -->
+  <div id="drawer" class="drawer" hidden>
+    <div class="drawer-card">
+      <button id="dClose" class="btn sm close" aria-label="Close">✕</button>
+      <div id="dBody"></div>
+    </div>
+  </div>
+</main>
+<script src="/static/a11y.js"></script>
+<script src="/static/login.js"></script>
+<script src="/static/admin.js"></script>
+<script>A11y.skipLink("main");A11y.toolbar(document.getElementById("a11ySlot"));</script>
+</body>
+</html>

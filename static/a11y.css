@@ -1,0 +1,170 @@
+/*
+ SOUL AI - Smart Library Assistant: AI assistant and live OPAC for libraries running SOUL
+ Copyright (C) 2025-2026 Ashish Kumar Srivastava, Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur
+ SPDX-License-Identifier: AGPL-3.0-or-later
+
+ This program is free software: you can redistribute it and/or modify it under the terms of the
+ GNU Affero General Public License as published by the Free Software Foundation, either version 3
+ of the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY;
+ see the LICENSE file for details.
+*/
+/* Accessibility layer: toolbar, display modes, focus, contrast fixes. Loaded by all pages after their own CSS. */
+
+/* --- skip link & screen-reader-only text --- */
+.skip{position:absolute;left:8px;top:-60px;background:#fff;color:#0A2540;padding:10px 14px;border:3px solid #D4AF37;border-radius:8px;font-weight:700;z-index:1000;text-decoration:none}
+.skip:focus{top:8px;outline:none}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* --- strong, consistent keyboard focus everywhere --- */
+:focus-visible{outline:3px solid #D4AF37!important;outline-offset:2px;box-shadow:0 0 0 5px rgba(10,37,64,.35)!important}
+button,a,input,select,summary,[tabindex]{scroll-margin:80px}
+
+/* --- contrast fixes to the base theme (gold-on-navy was ~2.9:1) --- */
+.btn.gold,.ll-btn.gold,.send{font-weight:800}
+.title{color:#F3D472}                              /* lighter gold for header text: 7.5:1 on navy */
+.status{color:#E3EEFF}
+.uni{color:#E3EEFF}
+.chip{color:#0A2540;border-color:#8a6d12}
+.muted,.pf-list dt,.kpi .l,.kpi .s,.panel-h h3 small,.src,.ll-sub,.ll-help{color:#4d5f74}   /* was #5d6f84: 4.5:1 -> 6.2:1 */
+tr.late td{color:#a8233b}                           /* darker red, 5.9:1 */
+tr.late td:first-child::before,.dt tr.late td:first-child::before,.acct tr.late td:first-child::before{content:"⚠ ";font-weight:700}  /* not colour alone */
+.pill.no{color:#a8233b}.pill.ok{color:#166d3f}
+
+/* --- minimum target sizes (WCAG 2.5.5 / 2.5.8) --- */
+.chip,.btn,.ll-btn,.lang button,.tab,.a11y-read,.a11y-mic{min-height:44px}
+.lang button{padding:9px 14px}
+
+/* --- toolbar --- */
+.a11y-bar{position:relative}
+.a11y-toggle{background:#fff;color:#0A2540;border:2px solid #D4AF37;border-radius:10px;padding:8px 12px;font-weight:700;cursor:pointer;font-size:14px}
+.a11y-toggle span{display:inline}
+.a11y-panel[hidden]{display:none!important}
+.a11y-panel{position:absolute;right:0;top:calc(100% + 8px);background:#fff;color:#1b2a3a;border:1px solid #c7d1de;border-radius:14px;padding:14px;width:300px;z-index:50;box-shadow:0 18px 50px rgba(10,37,64,.25);display:flex;flex-direction:column;gap:10px;text-align:left;font-size:14px}
+.a11y-panel label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.a11y-panel select{padding:9px;border:1.5px solid #c7d1de;border-radius:8px;font-size:15px;background:#fff;color:#1b2a3a}
+.a11y-chk{flex-direction:row!important;align-items:center;gap:10px!important}
+.a11y-chk input{width:22px;height:22px}
+.a11y-chkbtn{text-align:left;padding:10px;border-radius:8px;border:1.5px solid #c7d1de;background:#f5f8fc;font-weight:700;cursor:pointer;color:#1b2a3a;font-size:15px}
+.a11y-chkbtn[aria-pressed="true"]{background:#0A2540;color:#fff;border-color:#0A2540}
+.a11y-link{background:none;border:0;color:#2558c9;text-decoration:underline;cursor:pointer;text-align:left;padding:4px 0}
+
+/* --- per-reply read button & mic --- */
+.msg.bot{position:relative;padding-right:56px}
+.a11y-read{position:absolute;right:8px;top:8px;border:1px solid #c7d1de;background:#fff;border-radius:10px;width:40px;height:40px;cursor:pointer;font-size:18px;line-height:1}
+.a11y-read:hover{background:#fff9e6}
+.a11y-mic{width:52px;border-color:#c7d1de;font-size:20px}
+.a11y-mic.on{background:#a8233b;color:#fff;border-color:#a8233b;animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(168,35,59,.5)}50%{box-shadow:0 0 0 10px rgba(168,35,59,0)}}
+html[data-speak="off"] .a11y-read{opacity:.85}
+
+/* --- text size (applies to everything via rem/em scale of the root) --- */
+html[data-size="-1"]{font-size:88%}
+html[data-size="1"]{font-size:118%}
+html[data-size="2"]{font-size:140%}
+html[data-size="1"] body,html[data-size="2"] body{font-size:1rem}
+html[data-size="1"] .msg,html[data-size="2"] .msg,html[data-size="1"] .composer input,html[data-size="2"] .composer input,
+html[data-size="1"] .chip,html[data-size="2"] .chip,html[data-size="1"] td,html[data-size="2"] td,html[data-size="1"] th,html[data-size="2"] th,
+html[data-size="1"] .btn,html[data-size="2"] .btn,html[data-size="1"] .ll,html[data-size="2"] .ll,html[data-size="1"] .ll input,html[data-size="2"] .ll input{font-size:1em}
+html[data-size="2"] .msg{max-width:96%}
+html[data-size="2"] .app{max-width:none}
+
+/* --- easy-read font (wide, open letterforms; falls back to system sans) --- */
+html[data-font="dyslexic"] body,html[data-font="dyslexic"] input,html[data-font="dyslexic"] button,html[data-font="dyslexic"] select{font-family:"OpenDyslexic","Comic Sans MS","Verdana","Trebuchet MS",sans-serif!important;letter-spacing:.03em;word-spacing:.08em;line-height:1.7}
+
+/* --- reduced motion --- */
+html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-motion="reduce"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* --- high contrast: white on black --- */
+html[data-contrast="dark"]{--navy:#000;--navy2:#000;--gold:#ffd54a;--gold2:#ffd54a;--bg:#000;--card:#000;--ink:#fff;--muted:#e6e6e6;--line:#9a9a9a;--green:#6cf08a;--red:#ff7b8a;--blue:#8ab4ff}
+html[data-contrast="dark"] body,html[data-contrast="dark"] .app,html[data-contrast="dark"] .chat,html[data-contrast="dark"] .panel,html[data-contrast="dark"] .card-s,html[data-contrast="dark"] .kpi,html[data-contrast="dark"] .card,
+html[data-contrast="dark"] .msg.bot,html[data-contrast="dark"] .chips,html[data-contrast="dark"] .composer,html[data-contrast="dark"] .note,html[data-contrast="dark"] .book,html[data-contrast="dark"] .a11y-panel,html[data-contrast="dark"] .drawer-card,
+html[data-contrast="dark"] .login .card,html[data-contrast="dark"] .wrap-sm select,html[data-contrast="dark"] .form input,html[data-contrast="dark"] .form select{background:#000!important;color:#fff!important;border-color:#bbb!important}
+html[data-contrast="dark"] .top{background:#000!important;border-bottom:4px solid #ffd54a}
+html[data-contrast="dark"] .msg.user{background:#1a1a1a!important;color:#fff!important;border:2px solid #fff}
+html[data-contrast="dark"] .btn,html[data-contrast="dark"] .ll-btn,html[data-contrast="dark"] .chip,html[data-contrast="dark"] .a11y-toggle,html[data-contrast="dark"] .a11y-read,html[data-contrast="dark"] .tab{background:#000!important;color:#fff!important;border:2px solid #fff!important}
+html[data-contrast="dark"] .btn.gold,html[data-contrast="dark"] .ll-btn.gold,html[data-contrast="dark"] .lang button.on,html[data-contrast="dark"] .send,html[data-contrast="dark"] .a11y-chkbtn[aria-pressed="true"]{background:#ffd54a!important;color:#000!important;border-color:#ffd54a!important}
+html[data-contrast="dark"] th,html[data-contrast="dark"] .msg.bot .dt th{background:#fff!important;color:#000!important}
+html[data-contrast="dark"] td,html[data-contrast="dark"] .msg.bot .dt td{background:#000!important;color:#fff!important;border-color:#777!important}
+html[data-contrast="dark"] a{color:#8ab4ff!important}
+html[data-contrast="dark"] input,html[data-contrast="dark"] select,html[data-contrast="dark"] .composer input,html[data-contrast="dark"] .ll input{background:#000!important;color:#fff!important;border:2px solid #fff!important}
+html[data-contrast="dark"] .pill{background:#222!important;color:#fff!important;border:1px solid #fff}
+html[data-contrast="dark"] img.logo{background:#fff}
+html[data-contrast="dark"] .alert,html[data-contrast="dark"] .notice,html[data-contrast="dark"] .ll-err,html[data-contrast="dark"] .err{background:#000!important;color:#fff!important;border:2px solid #ffd54a!important}
+html[data-contrast="dark"] .meter{background:#333}html[data-contrast="dark"] .meter i{background:#ffd54a}
+html[data-contrast="dark"] .bars .c i{background:#ffd54a}html[data-contrast="dark"] .hbars .r div i{background:#ffd54a}
+
+/* --- high contrast: yellow on black (common for low-vision / photophobia) --- */
+html[data-contrast="yellow"]{--navy:#000;--navy2:#000;--gold:#ffff00;--gold2:#ffff00;--bg:#000;--card:#000;--ink:#ffff00;--muted:#ffe97a;--line:#b9a700;--green:#ffff00;--red:#ffff00;--blue:#ffff00}
+html[data-contrast="yellow"] body,html[data-contrast="yellow"] .app,html[data-contrast="yellow"] .chat,html[data-contrast="yellow"] .panel,html[data-contrast="yellow"] .card-s,html[data-contrast="yellow"] .kpi,html[data-contrast="yellow"] .card,
+html[data-contrast="yellow"] .msg.bot,html[data-contrast="yellow"] .msg.user,html[data-contrast="yellow"] .chips,html[data-contrast="yellow"] .composer,html[data-contrast="yellow"] .note,html[data-contrast="yellow"] .book,html[data-contrast="yellow"] .a11y-panel,html[data-contrast="yellow"] .drawer-card,
+html[data-contrast="yellow"] .login .card,html[data-contrast="yellow"] .top,html[data-contrast="yellow"] td,html[data-contrast="yellow"] .msg.bot .dt td,html[data-contrast="yellow"] .form input,html[data-contrast="yellow"] .form select{background:#000!important;color:#ff0!important;border-color:#ff0!important}
+html[data-contrast="yellow"] .msg{border:2px solid #ff0}
+html[data-contrast="yellow"] .btn,html[data-contrast="yellow"] .ll-btn,html[data-contrast="yellow"] .chip,html[data-contrast="yellow"] .a11y-toggle,html[data-contrast="yellow"] .a11y-read,html[data-contrast="yellow"] .tab,html[data-contrast="yellow"] .lang button,html[data-contrast="yellow"] .a11y-chkbtn{background:#000!important;color:#ff0!important;border:2px solid #ff0!important}
+html[data-contrast="yellow"] .btn.gold,html[data-contrast="yellow"] .ll-btn.gold,html[data-contrast="yellow"] .lang button.on,html[data-contrast="yellow"] .send,html[data-contrast="yellow"] .a11y-chkbtn[aria-pressed="true"],html[data-contrast="yellow"] th,html[data-contrast="yellow"] .msg.bot .dt th{background:#ff0!important;color:#000!important;border-color:#ff0!important}
+html[data-contrast="yellow"] a,html[data-contrast="yellow"] .title,html[data-contrast="yellow"] .uni,html[data-contrast="yellow"] .status,html[data-contrast="yellow"] .pill,html[data-contrast="yellow"] .muted,html[data-contrast="yellow"] .src{color:#ff0!important;background:transparent!important}
+html[data-contrast="yellow"] input,html[data-contrast="yellow"] select,html[data-contrast="yellow"] .composer input,html[data-contrast="yellow"] .ll input{background:#000!important;color:#ff0!important;border:2px solid #ff0!important}
+html[data-contrast="yellow"] input::placeholder{color:#d6cf5a}
+html[data-contrast="yellow"] img.logo{background:#fff}
+html[data-contrast="yellow"] .alert,html[data-contrast="yellow"] .notice,html[data-contrast="yellow"] .ll-err,html[data-contrast="yellow"] .err{background:#000!important;color:#ff0!important;border:2px solid #ff0!important}
+html[data-contrast="yellow"] .meter{background:#333}html[data-contrast="yellow"] .meter i,html[data-contrast="yellow"] .bars .c i,html[data-contrast="yellow"] .hbars .r div i{background:#ff0}
+
+@media (max-width:640px){.a11y-toggle span{display:none}.a11y-panel{right:auto;left:0}}
+@media print{.a11y-bar,.a11y-read,.a11y-mic,.skip{display:none!important}}
+
+/* --- fixes found by the in-browser checker --- */
+.a11y-link{min-height:32px;padding:6px 8px}
+html[data-contrast="dark"] .ll,html[data-contrast="dark"] .ll *:not(input):not(select):not(.ll-btn.gold),html[data-contrast="dark"] .doc,html[data-contrast="dark"] .doc *:not(th),
+html[data-contrast="dark"] .drawer-card *,html[data-contrast="dark"] .kv dt,html[data-contrast="dark"] .kv dd,html[data-contrast="dark"] .editbox,html[data-contrast="dark"] .editbox *:not(input):not(.btn.gold),
+html[data-contrast="dark"] .panel *:not(th):not(.btn.gold):not(input):not(select),html[data-contrast="dark"] .card-s *,html[data-contrast="dark"] .kpi *,html[data-contrast="dark"] .alert,html[data-contrast="dark"] .book *{color:#fff!important}
+html[data-contrast="dark"] .ll h3,html[data-contrast="dark"] .doc h2,html[data-contrast="dark"] .panel-h h3,html[data-contrast="dark"] .pf-name,html[data-contrast="dark"] .kpi .v,html[data-contrast="dark"] .book .t{color:#ffd54a!important}
+html[data-contrast="dark"] .doc,html[data-contrast="dark"] .editbox,html[data-contrast="dark"] .validity,html[data-contrast="dark"] .rule,html[data-contrast="dark"] .money-row,html[data-contrast="dark"] .book{background:#000!important;border-color:#bbb!important}
+html[data-contrast="dark"] kbd{background:#222;color:#fff;border:1px solid #fff;padding:1px 5px;border-radius:4px}
+html[data-contrast="dark"] .ll-ok{background:#000!important;color:#6cf08a!important;border-color:#6cf08a!important}
+html[data-contrast="yellow"] .ll,html[data-contrast="yellow"] .ll *:not(input):not(select):not(.ll-btn.gold),html[data-contrast="yellow"] .doc,html[data-contrast="yellow"] .doc *:not(th),
+html[data-contrast="yellow"] .drawer-card *,html[data-contrast="yellow"] .kv dt,html[data-contrast="yellow"] .kv dd,html[data-contrast="yellow"] .editbox *:not(input):not(.btn.gold),
+html[data-contrast="yellow"] .panel *:not(th):not(.btn.gold):not(input):not(select),html[data-contrast="yellow"] .card-s *,html[data-contrast="yellow"] .kpi *,html[data-contrast="yellow"] .alert,html[data-contrast="yellow"] .book *,html[data-contrast="yellow"] .ll-ok{color:#ff0!important}
+html[data-contrast="yellow"] .doc,html[data-contrast="yellow"] .editbox,html[data-contrast="yellow"] .validity,html[data-contrast="yellow"] .rule,html[data-contrast="yellow"] .money-row,html[data-contrast="yellow"] .book,html[data-contrast="yellow"] .ll-ok{background:#000!important;border-color:#ff0!important}
+html[data-contrast="yellow"] kbd{background:#000;color:#ff0;border:1px solid #ff0;padding:1px 5px;border-radius:4px}
+html[data-contrast="yellow"] .pill{border:1px solid #ff0}
+html[data-contrast="dark"] .ll-opt,html[data-contrast="yellow"] .ll-opt{background:#000!important;border:2px solid currentColor!important}
+
+/* dashboard contrast fixes */
+.tag{background:#0A2540!important;color:#fff!important}
+.kpi .v small{color:#4d5f74!important;font-size:14px}
+.validity .row b[style]{filter:saturate(1.2) brightness(.85)}
+.foot{color:#4d5f74}
+html[data-contrast="dark"] .tag,html[data-contrast="dark"] .kpi .v small,html[data-contrast="dark"] .validity .row b,html[data-contrast="dark"] .foot,html[data-contrast="dark"] .pill{color:#fff!important;background:#111!important}
+html[data-contrast="yellow"] .tag,html[data-contrast="yellow"] .kpi .v small,html[data-contrast="yellow"] .validity .row b,html[data-contrast="yellow"] .foot,html[data-contrast="yellow"] .pill{color:#ff0!important;background:#000!important}
+.pill.warn{color:#6d4a00}.pill.ok{color:#14663b;background:#d8f3e3}
+
+.c-bad{color:#a8233b}.c-warn{color:#7a5200}.c-ok{color:#166d3f}.kpi-of{font-size:14px;color:#4d5f74}
+.pill.warn{background:#ffe9b8;color:#5c3d00}
+html[data-contrast="dark"] .c-bad,html[data-contrast="dark"] .c-warn,html[data-contrast="dark"] .c-ok,html[data-contrast="dark"] .kpi-of{color:#fff!important}
+html[data-contrast="yellow"] .c-bad,html[data-contrast="yellow"] .c-warn,html[data-contrast="yellow"] .c-ok,html[data-contrast="yellow"] .kpi-of{color:#ff0!important}
+/* chart value labels, tab badges, overdue pill, footer link */
+.bars .c i b{color:#0A2540;background:#fff;border-radius:6px;padding:0 4px}
+.tab small{background:#0A2540;color:#fff;font-weight:700}
+.tab.on small{background:#0A2540;color:#fff}
+.pill.bad{background:#f7d4da;color:#7a1528}
+.note a{display:inline-block;padding:6px 2px;font-weight:600}
+html[data-contrast="dark"] .bars .c i b,html[data-contrast="dark"] .tab small{background:#000!important;color:#ffd54a!important;border:1px solid #ffd54a}
+html[data-contrast="yellow"] .bars .c i b,html[data-contrast="yellow"] .tab small{background:#000!important;color:#ff0!important;border:1px solid #ff0}
+html[data-contrast="dark"] .pill.bad,html[data-contrast="dark"] .pill.warn,html[data-contrast="dark"] .pill.ok{background:#111!important;color:#fff!important}
+html[data-contrast="yellow"] .pill.bad,html[data-contrast="yellow"] .pill.warn,html[data-contrast="yellow"] .pill.ok{background:#000!important;color:#ff0!important}
+.a11y-mic.off{opacity:.55}
+
+.a11y-stopbar{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);z-index:9000;display:flex;align-items:center;gap:12px;background:#0b2545;color:#fff;padding:10px 14px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:15px;max-width:94vw}
+.a11y-stopbar[hidden]{display:none!important}
+.a11y-stopbar .btn{background:#e0a800;color:#0b2545;border:0;font-weight:700;min-height:44px;padding:0 16px;border-radius:10px;cursor:pointer}
+.a11y-read.on{background:#ffe9a8;border-color:#e0a800}
+@media (max-width:600px){.a11y-stopbar{bottom:140px;font-size:13px}}
+
+.a11y-standby{position:fixed;right:16px;bottom:16px;z-index:8999;display:flex;align-items:center;gap:10px;background:#fff8e1;color:#0b2545;border:1px solid #e0a800;padding:8px 12px;border-radius:999px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.a11y-standby[hidden]{display:none!important}
+.a11y-standby button{background:none;border:0;color:#0b2545;text-decoration:underline;cursor:pointer;font-size:14px;min-height:32px}
+
+.a11y-voice{border:1px solid #d9dee6;border-radius:10px;padding:8px 10px;margin:6px 0;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.a11y-voice legend{font-weight:700;padding:0 4px}
+.a11y-voice select{max-width:230px}
+.a11y-voice .a11y-tip{flex-basis:100%;color:#5b6774;font-size:12px}

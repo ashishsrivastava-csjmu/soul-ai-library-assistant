@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+certs/*
+!certs/.gitkeep
+data/staff.json
+data/catalogue.csv
+logs/*
+!logs/.gitkeep
+ports.txt
+*.log
