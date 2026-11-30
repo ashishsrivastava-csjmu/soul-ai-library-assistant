@@ -1,5 +1,7 @@
 # SOUL AI · Smart Library Assistant
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24677869.svg)](https://doi.org/10.5281/zenodo.24677869) [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+
 **An open-source, bilingual (English/Hindi), voice-enabled AI assistant and live OPAC for libraries that run
 SOUL 3.0** — built and run at the Central Library, Chhatrapati Shahu Ji Maharaj University, Kanpur (India).
 
@@ -58,7 +60,9 @@ tests/        pytest suite
 
 ## Citation
 
-> Srivastava, A. K. (2026). *SOUL AI: Smart Library Assistant — an open-source bilingual AI assistant and live OPAC for SOUL libraries* (Version 1.0.0) [Computer software]. Central Library, CSJM University, Kanpur. https://github.com/REPLACE_WITH_YOUR_ACCOUNT/soul-ai-library-assistant
+> Srivastava, A. K. (2026). *SOUL AI: Smart Library Assistant — an open-source bilingual AI assistant and live OPAC for SOUL libraries* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24677869
+
+Source code: https://github.com/ashishsrivastava-csjmu/soul-ai-library-assistant
 
 See `CITATION.cff`. A paper describing the design and its evaluation is in preparation.
 
