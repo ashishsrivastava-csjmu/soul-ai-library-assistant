@@ -68,8 +68,7 @@ See `CITATION.cff`. A paper describing the design and its evaluation is in prepa
 
 ## Acknowledgements
 
-Developed by Ashish Kumar Srivastava, University Librarian, CSJM University, Kanpur, with the encouragement
-of Prof. Vinay Kumar Pathak, Vice-Chancellor, and the help of students of the University. SOUL 3.0 is the
+Developed by Ashish Kumar Srivastava, University Librarian, CSJM University, Kanpur. SOUL 3.0 is the
 library management software of INFLIBNET Centre, Gandhinagar; this assistant is an independent add-on and
 is not affiliated with INFLIBNET.
 
